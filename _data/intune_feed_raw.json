@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-11-27T19:46:51.098963+00:00",
-  "date": "2026-11-27",
+  "generated_utc": "2026-11-30T23:54:08.259031+00:00",
+  "date": "2026-11-30",
   "lookback_hours": 25,
   "source_status": [
     {
       "name": "CISA Cyber Advisories",
       "status": "OK",
-      "count": 0
+      "count": 2
     },
     {
       "name": "Microsoft 365 Roadmap",
@@ -16,7 +16,7 @@
     {
       "name": "Microsoft Intune What's New",
       "status": "OK",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Windows IT Pro Blog",
@@ -36,17 +36,17 @@
     {
       "name": "BleepingComputer",
       "status": "OK",
-      "count": 3
+      "count": 1
     },
     {
       "name": "Neowin",
       "status": "OK",
-      "count": 3
+      "count": 1
     },
     {
       "name": "The Hacker News",
       "status": "OK",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Krebs on Security",
@@ -98,98 +98,99 @@
   "items": {
     "high_alert": [
       {
-        "fingerprint": "058030b3465d",
-        "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-        "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+        "fingerprint": "00b834d93257",
+        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
         "source": "BleepingComputer",
-        "published": "2026-11-27T17:06:13+00:00",
-        "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
+        "published": "2026-11-30T16:20:14+00:00",
+        "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
         "category": "high_alert"
       },
       {
-        "fingerprint": "bc02e31f24cd",
-        "title": "Cybercriminals claim breach of web hosting provider GoDaddy, leaking 37.5 GB of data",
-        "link": "https://www.neowin.net/news/cybercriminals-claim-breach-of-web-hosting-provider-godaddy-leaking-375gb-of-data/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-11-27T13:24:01+00:00",
-        "summary": "A ransomware group called Inception has publicly posted internal data that allegedly belongs to web hosting provider and domain registrar company GoDaddy. Read more...",
+        "fingerprint": "84458efa5d08",
+        "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-11-30T12:00:00+00:00",
+        "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malici...",
         "category": "high_alert"
       },
       {
-        "fingerprint": "9a7c385af859",
-        "title": "Fake GTA VI for PC ports are infecting victims with ClickFix malware on Github",
-        "link": "https://www.neowin.net/news/fake-gta-vi-for-pc-ports-are-infecting-victims-with-clickfix-malware-on-github/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-11-27T09:42:01+00:00",
-        "summary": "Cybercriminals are taking advantage of community efforts to create a GTA VI PC port by creating GitHub repositories that \"offer\" the game. However, this only infects victims' devices with malware. Read more...",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "1a2d83812f56",
-        "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-        "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+        "fingerprint": "b3033b6ac560",
+        "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+        "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
         "source": "The Hacker News",
-        "published": "2026-11-27T09:29:30+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
+        "published": "2026-11-30T08:51:11+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
         "category": "high_alert"
       },
       {
-        "fingerprint": "3c7790fb83e9",
-        "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-        "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-        "source": "BleepingComputer",
-        "published": "2026-11-27T08:06:58+00:00",
-        "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "a79ab3c72458",
-        "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-        "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+        "fingerprint": "adac35c093a7",
+        "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+        "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
         "source": "The Hacker News",
-        "published": "2026-11-27T05:48:20+00:00",
-        "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "f1492566560b",
-        "title": "Malicious live wallpaper app delivered via Meta ads steals sensitive data, spies on emails",
-        "link": "https://www.neowin.net/news/malicious-live-wallpaper-app-delivered-via-meta-ads-steals-sensitive-data-spies-on-emails/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-11-27T04:50:01+00:00",
-        "summary": "A new version of an infostealer malware is hiding behind a malicious Meta ad offering live wallpaper app downloads. The malware is capable of spying on users and stealing session cookies. Read more...",
+        "published": "2026-11-30T05:46:07+00:00",
+        "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
         "category": "high_alert"
       }
     ],
     "bad_updates": [],
     "upcoming_changes": [],
-    "official_news": [],
+    "official_news": [
+      {
+        "fingerprint": "5c43912c9d9a",
+        "title": "Study guide for Exam MD-102: Managing and Securing Microsoft 365 Endpoints by using Intune",
+        "link": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102",
+        "source": "Microsoft Intune What's New",
+        "published": "2026-11-30T22:40:00+00:00",
+        "summary": "Study guide for Exam MD-102: Managing and Securing Microsoft 365 Endpoints by using Intune Summarize this article for me In this article Tip A new Practice Assessment experience is available on AI Skills Navigator that more closely aligns with the exam experience. You’re responsible for: Implementing solutions for efficient deployment and.",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "ad2b64d0aa52",
+        "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-11-30T12:00:00+00:00",
+        "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activi...",
+        "category": "official_news"
+      }
+    ],
     "community_buzz": [
       {
-        "fingerprint": "bc4bfb652e29",
-        "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-        "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+        "fingerprint": "d0b25ed24283",
+        "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+        "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
         "source": "The Hacker News",
-        "published": "2026-11-27T11:49:34+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
+        "published": "2026-11-30T17:53:41+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "222e6d1744ac",
-        "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-        "source": "BleepingComputer",
-        "published": "2026-11-27T09:08:16+00:00",
-        "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
+        "fingerprint": "adb7d8a09bc7",
+        "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+        "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+        "source": "The Hacker News",
+        "published": "2026-11-30T16:38:52+00:00",
+        "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "4c84d225e61c",
-        "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-        "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+        "fingerprint": "26080afaa4b8",
+        "title": "Massive GTA 6 patch fixes 100+ bugs, including first-person and 60 FPS glitches",
+        "link": "https://www.neowin.net/news/massive-gta-6-patch-fixes-100-bugs-including-first-person-and-60-fps-glitches/?utm_source=rss",
+        "source": "Neowin",
+        "published": "2026-11-30T12:24:01+00:00",
+        "summary": "Rockstar has released Grand Theft Auto VI update 930.087.001, packing over 100 bug fixes while patching the first-person and Xbox 60 FPS glitches. Read more...",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "718c1130c297",
+        "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+        "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
         "source": "The Hacker News",
-        "published": "2026-11-27T06:04:20+00:00",
-        "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
+        "published": "2026-11-30T12:04:14+00:00",
+        "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
         "category": "community_buzz"
       }
     ]
