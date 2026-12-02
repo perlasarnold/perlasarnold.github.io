@@ -1,22 +1,22 @@
 {
-  "generated_utc": "2026-11-30T23:54:08.259031+00:00",
-  "date": "2026-11-30",
+  "generated_utc": "2026-12-02T08:26:49.162505+00:00",
+  "date": "2026-12-02",
   "lookback_hours": 25,
   "source_status": [
     {
       "name": "CISA Cyber Advisories",
       "status": "OK",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Microsoft 365 Roadmap",
       "status": "OK",
-      "count": 0
+      "count": 22
     },
     {
       "name": "Microsoft Intune What's New",
       "status": "OK",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Windows IT Pro Blog",
@@ -26,7 +26,7 @@
     {
       "name": "Microsoft Security Blog",
       "status": "OK",
-      "count": 0
+      "count": 2
     },
     {
       "name": "Microsoft Entra Blog",
@@ -36,17 +36,17 @@
     {
       "name": "BleepingComputer",
       "status": "OK",
-      "count": 1
+      "count": 3
     },
     {
       "name": "Neowin",
       "status": "OK",
-      "count": 1
+      "count": 2
     },
     {
       "name": "The Hacker News",
       "status": "OK",
-      "count": 5
+      "count": 4
     },
     {
       "name": "Krebs on Security",
@@ -98,99 +98,352 @@
   "items": {
     "high_alert": [
       {
-        "fingerprint": "00b834d93257",
-        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-        "source": "BleepingComputer",
-        "published": "2026-11-30T16:20:14+00:00",
-        "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+        "fingerprint": "714e537f9439",
+        "title": "Fake two-factor authentication, AI apps on Microsoft Store hid malware",
+        "link": "https://www.neowin.net/news/fake-two-factor-authentication-ai-apps-on-microsoft-store-hid-malware/?utm_source=rss",
+        "source": "Neowin",
+        "published": "2026-12-02T03:44:01+00:00",
+        "summary": "Researchers at Palo Alto's Unit 42 have discovered several malicious apps on the Microsoft Store pretending to be 2FA and AI image editor tools. Read more...",
         "category": "high_alert"
       },
       {
-        "fingerprint": "84458efa5d08",
-        "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-        "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "fingerprint": "31f7e1af2ed4",
+        "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+        "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+        "source": "The Hacker News",
+        "published": "2026-12-01T16:50:26+00:00",
+        "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "b0fd5f993a19",
+        "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+        "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+        "source": "The Hacker News",
+        "published": "2026-12-01T16:31:45+00:00",
+        "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "181cf6c65c73",
+        "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+        "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+        "source": "The Hacker News",
+        "published": "2026-12-01T12:36:27+00:00",
+        "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "1808fca7df23",
+        "title": "Nextgen Healthcare Mirth Connect",
+        "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
         "source": "CISA Cyber Advisories",
-        "published": "2026-11-30T12:00:00+00:00",
-        "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malici...",
+        "published": "2026-12-01T12:00:00+00:00",
+        "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar...",
         "category": "high_alert"
       },
       {
-        "fingerprint": "b3033b6ac560",
-        "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-        "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-        "source": "The Hacker News",
-        "published": "2026-11-30T08:51:11+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+        "fingerprint": "5102026de553",
+        "title": "OFFIS DCMTK (DICOM Toolkit)",
+        "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-01T12:00:00+00:00",
+        "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 Vulnerabilities Missing Authoriz...",
         "category": "high_alert"
       },
       {
-        "fingerprint": "adac35c093a7",
-        "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-        "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+        "fingerprint": "cbce3dc70111",
+        "title": "WAGO OS Linux",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-01T12:00:00+00:00",
+        "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom wago_os_linux <4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "62be328097b3",
+        "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+        "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
         "source": "The Hacker News",
-        "published": "2026-11-30T05:46:07+00:00",
-        "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+        "published": "2026-12-01T09:37:01+00:00",
+        "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
         "category": "high_alert"
       }
     ],
     "bad_updates": [],
-    "upcoming_changes": [],
+    "upcoming_changes": [
+      {
+        "fingerprint": "ada65247ad7d",
+        "title": "Planner: Custom templates in shared and private channels in Microsoft Teams",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582255",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "You can now use custom templates in Planner through shared and private channels in Microsoft Teams. This will let you create and publish a new template or reuse an existing template published to the channel. GA date: February CY2027 Preview date: January CY2026",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "0447cfc850dc",
+        "title": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582253",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "Users can now export their chat responses to more formats, including PowerPoint, Excel, and PDF documents. Exports are now model-generated, allowing content to be transformed seamlessly across formats, making content easier to edit, share, and use across Microsoft 365. GA date: December CY2026",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "3fde91cee7e3",
+        "title": "Planner: Search tasks by keyword across task fields, notes, checklists and attachments",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582252",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "Filter by keyword in Planner now searches beyond task titles. Find tasks by task fields such as Labels, Bucket, Dates, Priority and custom fields, plus Notes, Checklists and Attachments. Matches are highlighted. Also available in My Day and My Tasks. GA date: December CY2026",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "e4814449d451",
+        "title": "Microsoft Teams: See two shared screens side by side in Teams Rooms",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582103",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "Keep meetings in Teams Rooms on Android moving with fewer interruptions from passing screen sharing back and forth. You can now view up to two shared screens side by side and switch to an expanded view when you want to focus on one. You can see who is presenting each screen, and layouts are optimized for rooms with one or two displays. This feature is available with Teams Rooms Pro. GA date: Ja...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "5912681b408c",
+        "title": "Dynamics 365 Commerce: Advanced product search",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582071",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "Advanced product search prepares and publishes product data for search in Microsoft Dynamics 365 Commerce. It combines product, variant, channel, and attribute relationships in headquarters to simplify search publishing. Administrators turn on the pipeline for selected legal entities and manage its synchronization and background processing. This enables faster product publishing and ensures sea...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "2fa48267135e",
+        "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582069",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "In Copilot Workspaces, you can now group files, pages, and other content into named sections such as Planning, Research, and Deliverables. Create and reorder sections, move content between them, and expand or collapse each section as needed. Everyone in the workspace sees the same organization. GA date: January CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "5080b67b50c0",
+        "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582068",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "In Copilot Workspaces, you can now link an existing Project in Copilot from \"Add content\" just like you add files and other references. Copilot in the Workspace can use supported files from the project’s context and outputs to inform chat responses in the workspace, without copying those files. GA date: January CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "786b84938d03",
+        "title": "Power Automate: Invoke LLM with expanded model and tool support in desktop flows",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582057",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "We're expanding the Invoke LLM action in Power Automate for desktop, enabling makers to incorporate AI-powered reasoning, content processing, and tool-based capabilities into their desktop flows. Makers can connect to their preferred AI models, submit natural language prompts, process files, and use model-generated responses in subsequent automation steps. This enables organizations to combine ...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "bdfa4ebc3924",
+        "title": "Microsoft Clipchamp: Create videos from PowerPoint with Copilot",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582054",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "We're introducing a new way to transform PowerPoint presentations into engaging, shareable videos using Copilot and Clipchamp. Users can create videos directly from PowerPoint, making it easier to repurpose existing presentations into compelling video content. GA date: December CY2026",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "58ba3f6626ea",
+        "title": "Dynamics 365 Finance: Financial Close Center",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581966",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "Run and steer the financial close in Dynamics 365 Finance from one workspace, with a live view of close progress, risk by legal entity, task dependencies and blockers. Turn your existing close checklist into a period plan, choose which tasks are completed manually or by AI agents, and keep finance in control with role-based visibility and results you can review. GA date: April CY2027 Preview da...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "fedb7ec75229",
+        "title": "Microsoft Power Platform governance and administration: Operational health metrics for Power Pages sites in Power Platform Monitor",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581786",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "What's changing: Power Pages sites now appear in Monitor in the Power Platform admin center. Admins can track site health in the same place they already monitor apps, flows and agents. Each site shows three daily metrics with 30 days of history: Session count Average session duration Page load time (P75) How this affects your organization: IT and Operations teams can view operational health met...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "81e8f5dec123",
+        "title": "Microsoft Power Platform governance and administration: Low-latency alerts and metrics in Monitor",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581785",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "What's changing: Monitor can now check alert rules on business-critical resources every hour instead of once a day. When admins create an alert rule, they can set the Data review period to 1 hour for a supported metric on a specific app, flow or agent. You can edit the Data review period on an alert rule once it has been set. The rule is checked against hourly data and can fire each hour that i...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "a8d7ee1fcec4",
+        "title": "Microsoft Power Platform governance and administration: Export Monitor metrics via API or PAC CLI",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581784",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "What's changing: Tenant admins can now export Monitor metrics out of the Power Platform admin center or the Microsoft admin center through a new Power Platform API endpoint or the Power Platform CLI (PAC CLI). The export returns daily metric totals for selected resources in OpenTelemetry (OTLP JSON) format. Admins can store the data in a location they manage and use it to: Keep history beyond M...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "8a17e08723c8",
+        "title": "Dynamics 365 Commerce: Czech Republic EET 2.0 fiscal integration",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581781",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "This feature provides an EFSTA/EFR fiscal integration sample for implementation partners and developers connecting Store Commerce transactions to the Czech Republic's EET 2.0 electronic sales reporting model. The sample uses EFSTA's unified integration interfaces to prepare supported retail transaction information and process registration results within the Dynamics 365 Commerce fiscal integrat...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "ac49b8db6727",
+        "title": "Microsoft Power Platform governance and administration: Route Monitor alert notifications to any connector backed destination",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581767",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "What's changing: Power Platform Monitor alerts no longer have to reach your team only by email. A new \"When an alert fires\" trigger in the Power Platform for Admins V2 connector lets tenant admins build a Power Automate cloud flow that runs whenever an opted-in Monitor alert fires. The flow can send the alert details to any destination that has a connector. For example, it can post to a Microso...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "b0584ec58d77",
+        "title": "Microsoft Viva: Inline images in discussion posts",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581740",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "Viva Engage is introducing support for inline images in discussion posts, making it easier to create rich, visually engaging conversations. Users will be able to insert images directly within the body of a post, alongside text, rather than having images appear only as attachments at the bottom. GA date: January CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "bd093e78bbba",
+        "title": "Microsoft Teams: Share key moments from your large events with Event Highlights",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581727",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "Help people quickly catch up on what mattered after your large events in Teams. Event Highlights is coming soon for eligible users and uses AI to create highlights from the transcript of events optimized for scale (previously called town halls). After your event ends, go back to its details in the Events app to create and publish highlights. GA date: January CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "345685533b08",
+        "title": "Microsoft Clipchamp: Copilot features and interface improvements for Clipchamp Player in web app",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580874",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "Enhancements to the Copilot experience in Clipchamp Player help deliver insights from your videos faster on the web. Ask questions, understand key information, and interact with video content through a familiar Microsoft 365 Copilot experience, all without leaving the player. GA date: December CY2026",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "2105b7384d8d",
+        "title": "Dynamics 365 Customer Insights - Data: Enhanced Addresses and Brands and Interests enrichments",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580486",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "Enhanced Addresses and Brands and Interests enrichments are now generally available in Dynamics 365 Customer Insights - Data. Enhanced Addresses helps improve the accuracy and completeness of customer address information, while Brands and Interests enriches customer profiles with insights into brand affinities and consumer interests. Together, these capabilities provide a richer understanding o...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "bec0a7602ed0",
+        "title": "Dynamics 365 Customer Insights - Data: Simplify segment creation for marketers by hiding unwanted tables and columns",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580484",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "Administrators can configure which tables and columns are visible to users when creating segments in Dynamics 365 Customer Insights - Data. By hiding irrelevant or unnecessary data, administrators can provide a more focused segmentation experience without removing the underlying data from the system. The Tables page in Customer Insights - Data allows you to select tables and use the \"Hide selec...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "47ce15b38996",
+        "title": "Dynamics 365 Project Operations: Withhold and release retention on project invoices",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579964",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "In construction, engineering, infrastructure, and facilities management, customers often withhold a percentage of each invoice, called retention or retainage, until the work is certified complete. Until now, Project Operations billed the full value of delivered work, so teams tracked retention outside the system. With AR retention, you can: Set a retention percentage on the project contract, a ...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "eefa098f23b9",
+        "title": "Dynamics 365 Contact Center: Microsoft Teams presence sync",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577886",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-01T23:59:32+00:00",
+        "summary": "Customers who are using both Dynamics 365 Contact Center and Microsoft Teams often find their representatives getting interrupted by an incoming voice conversation from other tool while they are in active conversation on one tool. Microsoft Teams presence sync will enable admins to sync the presence status between the two tools to prevent any such interruptions. GA date: January CY2027 Preview ...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "71363aab014e",
+        "title": "In development - Microsoft Intune",
+        "link": "https://learn.microsoft.com/en-us/intune/whats-new/in-development",
+        "source": "Microsoft Intune What's New",
+        "published": "2026-12-01T18:35:00+00:00",
+        "summary": "In development for Microsoft Intune Summarize this article for me In this article To help in your readiness and planning, this article lists Intune UI updates and features that are in development but not yet released. Note This ar... Tenant administration JIT registration reminder during Apple MDM push certificate renewal for iOS and iPadOS.",
+        "category": "upcoming_changes"
+      }
+    ],
     "official_news": [
       {
-        "fingerprint": "5c43912c9d9a",
-        "title": "Study guide for Exam MD-102: Managing and Securing Microsoft 365 Endpoints by using Intune",
-        "link": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102",
-        "source": "Microsoft Intune What's New",
-        "published": "2026-11-30T22:40:00+00:00",
-        "summary": "Study guide for Exam MD-102: Managing and Securing Microsoft 365 Endpoints by using Intune Summarize this article for me In this article Tip A new Practice Assessment experience is available on AI Skills Navigator that more closely aligns with the exam experience. You’re responsible for: Implementing solutions for efficient deployment and.",
+        "fingerprint": "46cf802ee98b",
+        "title": "Threat actors use AI-assisted framework to target Linux systems",
+        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+        "source": "Microsoft Security Blog",
+        "published": "2026-12-01T22:34:57+00:00",
+        "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .",
         "category": "official_news"
       },
       {
-        "fingerprint": "ad2b64d0aa52",
-        "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-        "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-        "source": "CISA Cyber Advisories",
-        "published": "2026-11-30T12:00:00+00:00",
-        "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activi...",
+        "fingerprint": "641883903997",
+        "title": "Manage Apple Volume-Purchased Apps - Microsoft Intune",
+        "link": "https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-vpp-apple",
+        "source": "Microsoft Intune What's New",
+        "published": "2026-12-01T18:35:00+00:00",
+        "summary": "How to Manage iOS and macOS Apps Purchased Through Apple Business Manager with Microsoft Intune Summarize this article for me In this article Apple lets you purchase multiple licenses for an app that you want to use in your organization on iOS/iPadOS and macOS devices using Apple Business Manager or Apple School Manager. You can then synchronize.",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "bc578b1cf648",
+        "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+        "source": "Microsoft Security Blog",
+        "published": "2026-12-01T17:00:00+00:00",
+        "summary": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems appeared first on Microsoft Security Blog .",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "bf4e1437a9ea",
+        "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+        "source": "BleepingComputer",
+        "published": "2026-12-01T13:08:08+00:00",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "8e35bbe3e119",
+        "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+        "source": "BleepingComputer",
+        "published": "2026-12-01T11:56:28+00:00",
+        "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "939f29e0f635",
+        "title": "CISA warns of hackers using AI tools to target federal agencies",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+        "source": "BleepingComputer",
+        "published": "2026-12-01T10:47:28+00:00",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
         "category": "official_news"
       }
     ],
     "community_buzz": [
       {
-        "fingerprint": "d0b25ed24283",
-        "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-        "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-        "source": "The Hacker News",
-        "published": "2026-11-30T17:53:41+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "adb7d8a09bc7",
-        "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-        "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-        "source": "The Hacker News",
-        "published": "2026-11-30T16:38:52+00:00",
-        "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "26080afaa4b8",
-        "title": "Massive GTA 6 patch fixes 100+ bugs, including first-person and 60 FPS glitches",
-        "link": "https://www.neowin.net/news/massive-gta-6-patch-fixes-100-bugs-including-first-person-and-60-fps-glitches/?utm_source=rss",
+        "fingerprint": "d9d855bdcb21",
+        "title": "Google fixes Authenticator bug that locked iPhone users out of accounts",
+        "link": "https://www.neowin.net/news/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-accounts/?utm_source=rss",
         "source": "Neowin",
-        "published": "2026-11-30T12:24:01+00:00",
-        "summary": "Rockstar has released Grand Theft Auto VI update 930.087.001, packing over 100 bug fixes while patching the first-person and Xbox 60 FPS glitches. Read more...",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "718c1130c297",
-        "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-        "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-        "source": "The Hacker News",
-        "published": "2026-11-30T12:04:14+00:00",
-        "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
+        "published": "2026-12-01T17:38:01+00:00",
+        "summary": "A faulty app update left iPhone users unable to access their two-factor authentication codes, locking some out of banking and work accounts until Google stepped in with a quick patch Read more...",
         "category": "community_buzz"
       }
     ]
