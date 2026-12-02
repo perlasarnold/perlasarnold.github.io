@@ -1,34 +1,44 @@
-# Security Digest - December 1, 2026
+# Security Digest - December 2, 2026
 
 Daily security intelligence briefing for infrastructure and endpoint management teams. Consolidated from authoritative research, vendor advisories, and community discussions.
 
-- **Generated (UTC):** 2026-12-01 04:21:05 +00:00
+- **Generated (UTC):** 2026-12-02 12:06:53 +00:00
 - **Lookback window:** 7 days
 
 ## 🚀 Top Research & Advisories
 - *No high-priority security research detected in this window.*
+## 🏗 Infrastructure
+- **[CVE-2026-125634](https://nvd.nist.gov/vuln/detail/CVE-2026-125634)** - *(NVD)*
+  Review server hardening and AD security posture.
+
+- **[Fake two-factor authentication, AI apps on Microsoft Store hid malware](https://www.neowin.net/news/fake-two-factor-authentication-ai-apps-on-microsoft-store-hid-malware/?utm_source=rss)** - *(Neowin)*
+  Review VPN client version and deployment.
+
+- **[Windows Server LDAP Signing Bypass Flaw CVE-2026-70229 Could Enable Active Directory Takeover](https://cybersecuritynews.com/windows-server-ldap-signing-bypass-flaw/)** - *(CybersecurityNews)*
+  Review server hardening and AD security posture.
+
 ## 🛠 Infrastructure & Endpoint Control
-- **[CVE-2026-105431](https://nvd.nist.gov/vuln/detail/CVE-2026-105431)** - *(NVD)*
-  Review security controls and policy updates.
-
-- **[CVE-2026-128797](https://nvd.nist.gov/vuln/detail/CVE-2026-128797)** - *(NVD)*
-  Review security controls and policy updates.
-
-- **[How to automatically sign in to Windows 11 without entering your password](https://www.neowin.net/guides/how-to-automatically-sign-in-to-windows-11-without-entering-your-password/?utm_source=rss)** - *(Neowin)*
+- **[Apple Rewind: Windows 11 on iPhone Duo, home robot delayed, and Apple Replays](https://www.neowin.net/news/apple-rewind-windows-11-on-iphone-duo-home-robot-delayed-and-apple-replays/?utm_source=rss)** - *(Neowin)*
   Validate workstation security baseline and update compliance.
 
-- **[Upgrade your PC with a lifetime Windows 11 digital license on sale](https://www.neowin.net/deals/upgrade-your-pc-with-a-lifetime-windows-11-digital-license-on-sale/?utm_source=rss)** - *(Neowin)*
+- **[CVE-2024-7430](https://www.cve.org/CVERecord?id=CVE-2024-7430)** - *(CVE.org)*
+  Review Office update channel health and security baseline compliance.
+
+- **[Microsoft shares what new Excel Dot & Entity functions are](https://www.neowin.net/news/microsoft-shares-what-new-excel-dot--entity-functions-are/?utm_source=rss)** - *(Neowin)*
+  Review Office update channel health and security baseline compliance.
+
+- **[Windows 11 27H2 or Windows 12? Microsoft officially confirms new upcoming system requirement](https://www.neowin.net/news/windows-11-27h2-or-windows-12-microsoft-officially-confirms-new-upcoming-system-requirement/?utm_source=rss)** - *(Neowin)*
   Validate workstation security baseline and update compliance.
 
 ## 🔍 Quick Links (Watch Items)
-- [Blink Outdoor 4 security camera gets jaw-dropping 65% discount, but act fast](https://www.neowin.net/deals/blink-outdoor-4-security-camera-gets-jaw-dropping-65-discount-but-act-fast/?utm_source=rss) - *(Neowin)*
-- [Upgrade your PC with a lifetime Windows 11 digital license on sale](https://www.neowin.net/deals/upgrade-your-pc-with-a-lifetime-windows-11-digital-license-on-sale/?utm_source=rss) - *(Neowin)*
-- [Fairphone 6 and 6+ owners are getting Android 17 sooner than ever](https://www.neowin.net/news/fairphone-6-and-6-owners-are-getting-android-17-sooner-than-ever/?utm_source=rss) - *(Neowin)*
-- [CVE-2026-10084](https://www.cve.org/CVERecord?id=CVE-2026-10084) - *(CVE.org)*
-- [CVE-2026-10084](https://nvd.nist.gov/vuln/detail/CVE-2026-10084) - *(NVD)*
-- [CVE-2026-105431](https://nvd.nist.gov/vuln/detail/CVE-2026-105431) - *(NVD)*
-- [CVE-2026-105431](https://www.cve.org/CVERecord?id=CVE-2026-105431) - *(CVE.org)*
-- [CVE-2026-105430](https://nvd.nist.gov/vuln/detail/CVE-2026-105430) - *(NVD)*
-- [CVE-2026-105430](https://www.cve.org/CVERecord?id=CVE-2026-105430) - *(CVE.org)*
-- [CVE-2026-105428](https://nvd.nist.gov/vuln/detail/CVE-2026-105428) - *(NVD)*
+- [Windows Server LDAP Signing Bypass Flaw CVE-2026-70229 Could Enable Active Directory Takeover](https://cybersecuritynews.com/windows-server-ldap-signing-bypass-flaw/) - *(CybersecurityNews)*
+- [Node.js 24.23.0 Strengthens Server Security Against Network Access-Control Bypass](https://cybersecuritynews.com/node-js-24-23-0-strengthens-server-security/) - *(CybersecurityNews)*
+- [CVE-2026-80295](https://nvd.nist.gov/vuln/detail/CVE-2026-80295) - *(NVD)*
+- [CVE-2026-80295](https://www.cve.org/CVERecord?id=CVE-2026-80295) - *(CVE.org)*
+- [CVE-2026-80294](https://nvd.nist.gov/vuln/detail/CVE-2026-80294) - *(NVD)*
+- [CVE-2026-80294](https://www.cve.org/CVERecord?id=CVE-2026-80294) - *(CVE.org)*
+- [CVE-2026-80293](https://www.cve.org/CVERecord?id=CVE-2026-80293) - *(CVE.org)*
+- [CVE-2026-80293](https://nvd.nist.gov/vuln/detail/CVE-2026-80293) - *(NVD)*
+- [CVE-2026-80292](https://www.cve.org/CVERecord?id=CVE-2026-80292) - *(CVE.org)*
+- [CVE-2026-80292](https://nvd.nist.gov/vuln/detail/CVE-2026-80292) - *(NVD)*
 
