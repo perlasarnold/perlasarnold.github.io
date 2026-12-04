@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-03T13:04:24.324508+00:00",
-  "date": "2026-12-03",
+  "generated_utc": "2026-12-04T19:34:57.078378+00:00",
+  "date": "2026-12-04",
   "lookback_hours": 25,
   "source_status": [
     {
@@ -11,12 +11,12 @@
     {
       "name": "Microsoft 365 Roadmap",
       "status": "OK",
-      "count": 18
+      "count": 14
     },
     {
       "name": "Microsoft Intune What's New",
       "status": "OK",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Windows IT Pro Blog",
@@ -26,7 +26,7 @@
     {
       "name": "Microsoft Security Blog",
       "status": "OK",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Microsoft Entra Blog",
@@ -36,17 +36,18 @@
     {
       "name": "BleepingComputer",
       "status": "OK",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Neowin",
-      "status": "OK",
-      "count": 5
+      "status": "Error",
+      "count": 0,
+      "message": "403 Client Error: Forbidden for url: https://www.neowin.net/news/rss/"
     },
     {
       "name": "The Hacker News",
       "status": "OK",
-      "count": 6
+      "count": 4
     },
     {
       "name": "Krebs on Security",
@@ -98,316 +99,208 @@
   "items": {
     "high_alert": [
       {
-        "fingerprint": "5031eb8cdf48",
-        "title": "UK announces ransomware payment ban for public sector orgs",
-        "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+        "fingerprint": "12ea1ff8d7d5",
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
         "source": "BleepingComputer",
-        "published": "2026-12-03T11:33:14+00:00",
-        "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+        "published": "2026-12-04T19:18:19+00:00",
+        "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
         "category": "high_alert"
       },
       {
-        "fingerprint": "1c9570dceb20",
-        "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-        "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-        "source": "The Hacker News",
-        "published": "2026-12-03T09:33:45+00:00",
-        "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "ca76b0b2a1df",
-        "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-        "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-        "source": "The Hacker News",
-        "published": "2026-12-03T06:44:42+00:00",
-        "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. \"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "670ccd814687",
-        "title": "Ransomware group claims Accenture data breach, including files tied to client engagements",
-        "link": "https://www.neowin.net/news/ransomware-group-claims-accenture-data-breach-including-files-tied-to-client-engagements/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-12-03T03:36:01+00:00",
-        "summary": "Global professional services company Accenture is investigating claims that it suffered a data breach after a cybercrime group named INC ransom listed the company on its data leak site. Read more...",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "7ccfaa3ceebd",
-        "title": "Foxconn discloses data breach after ransomware gang demands $15 million ransom",
-        "link": "https://www.neowin.net/news/foxconn-discloses-data-breach-after-ransomware-gang-demands-15-million-ransom/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-12-03T01:28:01+00:00",
-        "summary": "Foxconn, the world's largest electronics manufacturer, recently suffered a security breach. Cybercrime group WhiteArmor claimed responsibility for the incident. Read more...",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "653c2252538d",
-        "title": "New TZRat Android malware silently livestreams victims’ screens",
-        "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+        "fingerprint": "c3e3b068b615",
+        "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
         "source": "BleepingComputer",
-        "published": "2026-12-02T20:57:23+00:00",
-        "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+        "published": "2026-12-04T14:15:23+00:00",
+        "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
         "category": "high_alert"
       },
       {
-        "fingerprint": "b743ca062540",
-        "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-        "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+        "fingerprint": "5ac42337a5b8",
+        "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+        "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
         "source": "The Hacker News",
-        "published": "2026-12-02T15:30:43+00:00",
-        "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later. Two of them could be",
+        "published": "2026-12-04T07:08:57+00:00",
+        "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
         "category": "high_alert"
       },
       {
-        "fingerprint": "916f355e001a",
-        "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-        "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+        "fingerprint": "d02525c7a6c3",
+        "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+        "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
         "source": "The Hacker News",
-        "published": "2026-12-02T14:57:04+00:00",
-        "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "7207da14d9f5",
-        "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-        "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-        "source": "The Hacker News",
-        "published": "2026-12-02T13:30:23+00:00",
-        "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "c0cdf6459b2a",
-        "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-        "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-        "source": "BleepingComputer",
-        "published": "2026-12-02T13:05:42+00:00",
-        "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+        "published": "2026-12-04T04:19:14+00:00",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
         "category": "high_alert"
       }
     ],
     "bad_updates": [],
     "upcoming_changes": [
       {
-        "fingerprint": "a02fe0ba819d",
-        "title": "Microsoft Edge: Energy saver toolbar icon",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582587",
+        "fingerprint": "008b6b34ca86",
+        "title": "Outlook: Calendar Lock Screen Widget for iOS",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582705",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Energy saver will have an icon in the toolbar when the feature is active. Users will be able to see when energy saver is active and have an option to temporarily off the feature. GA date: April CY2027",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "Stay on top of your day with the new Outlook calendar widget for the iPhone and iPad lock screen. See what your next meeting is, when it starts, and where it is at a glance, without opening Outlook. Tap the widget to go straight to the meeting or your calendar. GA date: January CY2027",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "f2609d2167df",
-        "title": "Dynamics 365 Customer Insights - Journeys: Understand account engagement in one view",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582574",
+        "fingerprint": "7cbc9fde3976",
+        "title": "Outlook: Prepare with Copilot from a Meeting Invitation",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582703",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "See how accounts respond to marketing, which people are interacting and where new leads are emerging, all in one account-level view. Spot rising or declining account interest over time, so you know when to engage or adjust your approach. See the latest touchpoints and who interacted, so Sales can follow up with relevant context. Identify new leads generated by marketing, with names, so you can ...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "Get ready for your meetings without leaving your inbox. When you open an email with a meeting invitation, you'll see a Copilot card at the top of the message. Tap it to get a short meeting brief of 3–4 key points based on related emails, documents and chats you can access. If you want more detail, you can continue the conversation in chat. More info: https://support.microsoft.com/en-us/outlook/...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "f4116765296e",
-        "title": "Dynamics 365 Customer Insights - Journeys: Turn your account strategy into a ready-to-engage audience",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582573",
+        "fingerprint": "fe029c2545a9",
+        "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Turn an account strategy into a people audience. Select accounts or account criteria and reach the associated contacts or leads in their account context. Start with selected accounts or account attributes, such as industry, size or region. Build a segment of associated contacts or leads. Use account-based templates to exclude accounts with open service cases or opportunities. Activate the audie...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent. GA date: January CY2027 Preview date: December CY2026",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "5abde0a16f78",
-        "title": "Dynamics 365 Customer Insights - Journeys: Engage the right people and nurture target accounts with personalized journeys",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582572",
+        "fingerprint": "e618ae96e16d",
+        "title": "Microsoft Edge: “Fix an issue” experience in Edge Settings",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582586",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Create account-aware journeys that preserve the person-account relationship from targeting to follow-up, enabling personalized engagement and accurate attribution. Create account-aware journeys using segment or triggers that support channels, wait conditions, and attribute-based branching. Carry account context alongside the individual from targeting through supported journey steps. Optionally,...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "Microsoft Edge is introducing a new troubleshooting experience in Settings. Enterprise users signed into Edge with a personal Microsoft Account (MSA) can describe an issue and, with their consent, Edge can use relevant browser diagnostic and settings information to identify potential causes and suggest next steps. Admins can control availability to this feature using the PreventDataCollectionFo...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "eabfeb814c9f",
-        "title": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
+        "fingerprint": "a1fac470b527",
+        "title": "Outlook: Custom MailTips",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582585",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Directly create a static segment of decision-makers for each account. The segmentation skill in Coworks enable you to easily create a segment of key contacts from your target accounts to start engaging them in your next journeys. Add confirmed contacts as members of a static Customer Insights - Journeys segment. Name the segment the way you defined it in your outreach brief. Stay in control: on...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "Outlook for iOS and Android will support custom MailTips configured by your organization in Exchange Online. These messages provide users with additional information about recipients while composing an email, helping them make informed decisions before sending. GA date: January CY2027",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "b4f9bf227e4c",
-        "title": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
+        "fingerprint": "ecec5f43b86d",
+        "title": "Dynamics 365 Project Operations: Subcontract PO enhancement - Reversals",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582584",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Reach the right decision-makers across every account. The Target Group skill in Cowork uses your outreach goal and account list to suggest target groups, identifying key stakeholders and their roles in the buying decision. Share your outreach goal and receive suggested target group of contact for each account, based on their role and previous interactions. Check the list of contact that were ex...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "This enhancement improves subcontract reversal processing in Project Operations integrated with Finance. When a subcontract-related project actual is reversed, the system handles the associated subcontract receipt and product receipt based on their current processing status. This includes removing or correcting receipt information when applicable and preventing downstream receipt or invoice pro...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "7d1234babbb5",
-        "title": "Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal in Microsoft Copilot",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582569",
+        "fingerprint": "d25fff27bb99",
+        "title": "Dynamics 365 Project Operations: Shorten or extend bookings for project team members",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582576",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Turn an outreach prompt into a reviewed account list. The Account Context skill in Cowork checks your Dynamics 365 Customer Insights, Sales and Customer Service data, to suggest the best accounts to engage for your outreach. Describe your outreach goal and the accounts you want to reach in plain language. Get a proposed account list from your Dynamics 365 Sales and Customer Service data. Automa...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "Overview This feature enables project managers and resource managers to easily extend or shorten existing resource bookings when project timelines change. The system automatically adjusts booked hours for the updated date range, considering the resource's working calendar, availability, and booking allocation method. How to Use the Feature Navigate to Projects > Team and select one or more proj...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "25da301a8741",
-        "title": "Microsoft Teams: Pause and update your content privately before resuming screen share",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582049",
+        "fingerprint": "ae392454b30e",
+        "title": "Dynamics 365 Project Operations: Update booking duration for project team members",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582575",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Make changes to your shared content without attendees seeing every step. Presenters can now pause their screen share during a Teams meeting, update their content privately, and resume when they're ready--all without stopping and restarting the share. Attendees see the last frame, allowing them to continue consuming paused content. When you're ready, resume sharing from the sharing toolbar. GA d...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "Overview This feature enables project managers and resource managers to increase or decrease the booked hours of project team members (keeping booking dates unchanged) directly from the Team tab of a project. Users can specify a new total duration, choose how hours should be redistributed, and preview the impact before applying changes. How to Use the Feature Navigate to Projects > Team and sel...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "a8176cd75f7c",
-        "title": "Dynamics 365 Human Resources: Accelerate talent sourcing with centralized talent pools",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581901",
+        "fingerprint": "47c804475761",
+        "title": "Dynamics 365 Contact Center: Contact Center actions on AI agent non-responsiveness",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582566",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "The Talent Pool Management capability in Dynamics 365 Human Resources Recruiting enables recruiters to create and manage centralized collections of potential candidates based on their skills, qualifications, experience, and future hiring requirements. Recruiters can organize candidates into relevant talent pools, including candidates previously considered for other positions, silver medalists, ...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "Conversation continuity for Digital Messaging – AI agent non-response timeout rules This feature keeps messaging conversations from stalling when an AI agent has a glitch or fails to respond. Admins set a timer for Contact Center to monitor responsiveness from an AI agent. If an AI agent fails to respond to the customer within the allocated time, Contact Center can send informational messages a...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "2b169991fd0c",
-        "title": "Dynamics 365 Human Resources: Simplify candidate evaluation with AI-generated interview feedback summaries",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581900",
+        "fingerprint": "ac8eb5653146",
+        "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582559",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "The AI-powered interview feedback summarization capability in Dynamics 365 Human Resources Recruiting helps recruiters and hiring managers efficiently review candidate evaluations by automatically consolidating feedback submitted by multiple interviewers into a comprehensive, structured summary. Using AI, the system analyzes submitted interview feedback to identify key strengths, areas of conce...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copilot & Cowork DLP policy and choose the \"Restrict Copilot from processing content\" action. Content...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "2b9a8701af07",
-        "title": "Dynamics 365 Human Resources: Accelerate candidate screening with AI-powered profile matching",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581899",
+        "fingerprint": "47a96f538cea",
+        "title": "Microsoft Edge: Private on-device translation for webpages",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582260",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "The AI-powered applicant profile matching capability in Dynamics 365 Human Resources Recruiting helps recruiters efficiently evaluate applicants by automatically analyzing candidate profiles against job requirements. Using AI, the system evaluates relevant candidate information, including skills, work experience, education, and other job-specific criteria, to generate a profile match score and ...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "Microsoft Edge can now translate webpages on your device. Users choose supported language pairs in Settings > Languages and download the language models. For the selected pairs, webpage text and translated output stay on the device. Admins can manage this with the TranslateEnabled policy and the new TranslationAllowedTypes policy. GA date: February CY2027",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "481b7ebb000a",
-        "title": "Dynamics 365 Project Operations: Optimize Project Operations - Get recommendations for resources to be staffed",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581765",
+        "fingerprint": "2cf99c700e67",
+        "title": "Microsoft Edge: Qualified website identity information",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582257",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Overview The Resource Recommendations feature provides intelligent, data-driven recommendations by evaluating available resources against project requirements using factors such as relevant past experience, skills, availability, and cost impact. Each resource receives an overall recommendation score out of 10, along with detailed explanations of the factors contributing to the score. Users can ...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "Microsoft Edge will support Qualified Website Authentication Certificates (QWACs), allowing users to view verified organization identity information in Page Info for websites that successfully complete qualified certificate verification. This provides additional website identity information alongside existing HTTPS connection security. GA date: January CY2027",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "65a7afbda295",
-        "title": "Dynamics 365 Project Operations: Optimize Project Operations - View and add weekly time entry notes",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581764",
+        "fingerprint": "f90704c00677",
+        "title": "Dynamics 365 Contact Center: View performance metrics from QAA and impact on business KPIs",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580873",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Overview The Weekly Time Entry Notes feature in Dynamics 365 Project Operations enables team members to view and edit descriptions and external comments for multiple time entries within a week from a single interface. Instead of opening individual time entries to update their notes, users can manage descriptions and external comments across the entire week or a selected set of entries. Supporte...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "See how the Quality Assurance Agent is performing across your contact center. Supervisors and admins get metrics such as the number of conversations evaluated, the average quality score, and the conversations that fall below the quality threshold and need attention. These insights help teams track quality over time and focus on the conversations that matter most. GA date: December CY2026",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "e9378ff8483c",
-        "title": "Dynamics 365 Project Operations: Optimize Project Operations - Enhance experience for project team members",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581763",
+        "fingerprint": "fa9f85d86516",
+        "title": "Microsoft Copilot (Microsoft 365): Business Skill learning from your system",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579976",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Overview The Enhanced Team Member experience in Dynamics 365 Project Operations provides team members with a centralized experience to track their project bookings, manage assigned tasks, organize their work, and streamline time entry. Team members can view their project bookings and task assignments across daily, weekly, or monthly periods, break down assigned tasks into personal checklists, a...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "c982850620e7",
-        "title": "Dynamics 365 Project Operations: Optimize Project Operations - Delegate time entries during a specified date range",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581762",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Supported deployments: Project Operations Core and Project Operations Integrated with ERP. Overview Time Entry Delegation in Dynamics 365 Project Operations allows team members to temporarily delegate time entry responsibilities to another user. Delegates can view, create, edit, submit, recall, and delete time entries on behalf of the original user during a specified period. Enabling the featur...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "89a1dceb20c5",
-        "title": "Dynamics 365 Project Operations: Manage task grid column permissions",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581761",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Enable granular control over which task grid columns users can edit in Dynamics 365 Project Operations through reusable privilege templates. Administrators can define editable and read-only standard and custom columns, set an organization-wide default, and assign user-specific templates across projects. Project managers can override these defaults for individual team members on a specific proje...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "1077a33ceebc",
-        "title": "Dynamics 365 Project Operations: Default task grid view",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581760",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Configure consistent, project-ready task grid layouts using reusable Grid View Templates in Dynamics 365 Project Operations. Administrators can define which standard and custom columns appear and their display order, then set an organization-wide default for new projects. Project managers can select a different template to suit individual project needs and synchronize the grid with template upd...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "469c161f763e",
-        "title": "Dynamics 365 Project Operations: Optimize Project Operations - Invoice Editing Updates",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580481",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-02T23:58:27+00:00",
-        "summary": "Enhances the project invoicing experience by allowing billing teams to edit invoice line details and billable transactions directly within the modern invoice form. Users can make individual or bulk updates, review pending charges, and validate adjustments before confirming invoices. This streamlined experience reduces manual effort, minimizes navigation, and improves billing accuracy and effici...",
+        "published": "2026-12-04T00:17:04+00:00",
+        "summary": "Turn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to your organization—not generic templates. Instead of building every business skill from scratch, you can unlock the knowledge you’ve already...",
         "category": "upcoming_changes"
       }
     ],
     "official_news": [
       {
-        "fingerprint": "155e40b38c15",
-        "title": "Microsoft shares PowerShell script and steps to remove Windows Update client broker",
-        "link": "https://www.neowin.net/news/microsoft-shares-powershell-script-and-steps-to-remove-windows-update-client-broker/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-12-03T07:12:01+00:00",
-        "summary": "Microsoft announces a significant Autopatch change, as it has published guidance for admins managing a retiring component called Client Broker. Read more...",
-        "category": "official_news"
-      },
-      {
-        "fingerprint": "fc5256c8ad32",
-        "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-        "source": "Microsoft Security Blog",
-        "published": "2026-12-03T02:34:26+00:00",
-        "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog .",
+        "fingerprint": "8ef124377b96",
+        "title": "Learn about using Intune to manage Microsoft Defender settings on devices that aren't enrolled with Intune - Microsoft Intune",
+        "link": "https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/security-settings-management",
+        "source": "Microsoft Intune What's New",
+        "published": "2026-12-04T08:34:00+00:00",
+        "summary": "Learn how to use Intune endpoint security policies to manage Microsoft Defender for Endpoint on devices that are not enrolled with Intune Summarize this article for me In this article When you integrate Microsoft Intune with Microsoft Defender for Endpoint, you can use Intune endpoint security policies to manage the Defender security settings on.",
         "category": "official_news"
       }
     ],
     "community_buzz": [
       {
-        "fingerprint": "79f1a3f8a316",
-        "title": "Patches Take Weeks, Here's What to Do Until Then",
-        "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+        "fingerprint": "688b91780452",
+        "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+        "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
         "source": "The Hacker News",
-        "published": "2026-12-03T12:03:32+00:00",
-        "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
+        "published": "2026-12-04T16:16:11+00:00",
+        "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "2cefaaec5bda",
-        "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+        "fingerprint": "9536d67e17b1",
+        "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+        "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
         "source": "BleepingComputer",
-        "published": "2026-12-03T10:20:08+00:00",
-        "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+        "published": "2026-12-04T07:37:14+00:00",
+        "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "48fa2694f9c7",
-        "title": "Microsoft issues important warning to IT admins managing Windows versions with Intune",
-        "link": "https://www.neowin.net/news/microsoft-issues-important-warning-to-it-admins-managing-windows-versions-with-intune/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-12-03T00:02:01+00:00",
-        "summary": "A Windows 11 versioning change could cause headaches for IT admins, potentially flagging updated devices and blocking access to company resources. Read more...",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "d22617488436",
-        "title": "You may never download drivers from Windows Update directly again thanks to UniGetUI",
-        "link": "https://www.neowin.net/news/you-may-never-download-drivers-from-windows-update-directly-again-thanks-to-unigetui/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-12-02T22:08:01+00:00",
-        "summary": "UniGetUI makes managing Windows 11 app downloads easier than ever, and now it brings driver updates into the mix too. Read more...",
+        "fingerprint": "a7dd385a1768",
+        "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+        "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+        "source": "The Hacker News",
+        "published": "2026-12-04T07:26:58+00:00",
+        "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
         "category": "community_buzz"
       }
     ]
