@@ -1,47 +1,43 @@
-# Security Digest - December 3, 2026
+# Security Digest - December 4, 2026
 
 Daily security intelligence briefing for infrastructure and endpoint management teams. Consolidated from authoritative research, vendor advisories, and community discussions.
 
-- **Generated (UTC):** 2026-12-03 16:11:36 +00:00
+- **Generated (UTC):** 2026-12-04 21:45:30 +00:00
 - **Lookback window:** 7 days
 
 ## 🚀 Top Research & Advisories
 - *No high-priority security research detected in this window.*
 ## 🛠 Infrastructure & Endpoint Control
-- **[Creatives are fighting back against AI data scraping with a free new web extension](https://www.neowin.net/news/creatives-are-fighting-back-against-ai-data-scraping-with-a-free-new-web-extension/?utm_source=rss)** - *(Neowin)*
+- **[Adobe Acrobat 2020 owners hit by a sudden licence problem](https://www.neowin.net/news/adobe-acrobat-2020-owners-hit-by-a-sudden-licence-problem/?utm_source=rss)** - *(Neowin)*
   Confirm Adobe exposure; push updated deployment.
 
-- **[CVE-2026-119159](https://www.cve.org/CVERecord?id=CVE-2026-119159)** - *(CVE.org)*
-  Review security controls and policy updates.
-
-- **[Google Sheets just fixed an annoying Excel compatibility problem](https://www.neowin.net/news/google-sheets-just-fixed-an-annoying-excel-compatibility-problem/?utm_source=rss)** - *(Neowin)*
-  Review Office update channel health and security baseline compliance.
-
-- **[Hackers Use Fake GTA VI Launchers to Steal Passwords and Evade Antivirus Detection](https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/)** - *(CybersecurityNews)*
-  Review security controls and policy updates.
-
-- **[KB5127936: Microsoft admits default Windows 11 memory integrity causing recovery boot loop](https://www.neowin.net/news/kb5127936-microsoft-admits-default-windows-11-memory-integrity-causing-recovery-boot-loop/?utm_source=rss)** - *(Neowin)*
+- **[AMD outs new Windows 11/10 chipset driver for Ryzen 9000, 8000, 7000, 5000, 3000, and more](https://www.neowin.net/news/amd-outs-new-windows-1110-chipset-driver-for-ryzen-9000-8000-7000-5000-3000-and-more/?utm_source=rss)** - *(Neowin)*
   Validate workstation security baseline and update compliance.
 
-- **[Microsoft hints Windows 11 to lose many USB components, Apple FireWire, and more](https://www.neowin.net/news/microsoft-hints-windows-11-to-lose-many-usb-components-apple-firewire-and-more/?utm_source=rss)** - *(Neowin)*
+- **[Latest Windows 11 build lets you connect multiple PCs over USB4 to run AI models](https://www.neowin.net/news/latest-windows-11-build-lets-you-connect-multiple-pcs-over-usb4-to-run-ai-models/?utm_source=rss)** - *(Neowin)*
   Validate workstation security baseline and update compliance.
 
-- **[Microsoft shares PowerShell script and steps to remove Windows Update client broker](https://www.neowin.net/news/microsoft-shares-powershell-script-and-steps-to-remove-windows-update-client-broker/?utm_source=rss)** - *(Neowin)*
-  Evaluate update rings and expedite actions if needed.
+- **[Microsoft changing Windows 11 26H2 recovery servicing with latest build](https://www.neowin.net/news/microsoft-changing-windows-11-26h2-recovery-servicing-with-latest-build/?utm_source=rss)** - *(Neowin)*
+  Validate workstation security baseline and update compliance.
 
-## 🩹 Patch Tuesday & Update Experience
-- **[KB5127936: Microsoft admits default Windows 11 memory integrity causing recovery boot loop](https://www.neowin.net/news/kb5127936-microsoft-admits-default-windows-11-memory-integrity-causing-recovery-boot-loop/?utm_source=rss)** - *(Neowin)*
-  Microsoft acknowledges a Windows 11 security feature is causing start up troubles, as default Memory Integrity triggers frustrating recovery boot loops after KB5127936. Read more...
+- **[Microsoft Edge is getting an AI troubleshooter next month, here is how it works](https://www.neowin.net/news/microsoft-edge-is-getting-an-ai-troubleshooter-next-month-here-is-how-it-works/?utm_source=rss)** - *(Neowin)*
+  Validate Edge/WebView2 coverage; refresh managed package.
+
+- **[New Windows 11 builds bring improvements to File Explorer, Task Manager, and more](https://www.neowin.net/news/new-windows-11-builds-bring-improvements-to-file-explorer-task-manager-and-more/?utm_source=rss)** - *(Neowin)*
+  Validate workstation security baseline and update compliance.
+
+- **[Website owners have until March to avoid a Chrome security warning](https://www.neowin.net/news/website-owners-have-until-march-to-avoid-a-chrome-security-warning/?utm_source=rss)** - *(Neowin)*
+  Validate Chrome coverage; update managed package if needed.
 
 ## 🔍 Quick Links (Watch Items)
-- [KB5127936: Microsoft admits default Windows 11 memory integrity causing recovery boot loop](https://www.neowin.net/news/kb5127936-microsoft-admits-default-windows-11-memory-integrity-causing-recovery-boot-loop/?utm_source=rss) - *(Neowin)*
-- [NSA issues urgent warning after secret AI discoveries threaten the security of the internet](https://www.neowin.net/news/nsa-issues-urgent-warning-after-secret-ai-discoveries-threaten-the-security-of-the-internet/?utm_source=rss) - *(Neowin)*
-- [CVE-2026-137406](https://nvd.nist.gov/vuln/detail/CVE-2026-137406) - *(NVD)*
-- [CVE-2026-137406](https://www.cve.org/CVERecord?id=CVE-2026-137406) - *(CVE.org)*
-- [CVE-2026-137405](https://nvd.nist.gov/vuln/detail/CVE-2026-137405) - *(NVD)*
-- [CVE-2026-137405](https://www.cve.org/CVERecord?id=CVE-2026-137405) - *(CVE.org)*
-- [CVE-2026-137123](https://www.cve.org/CVERecord?id=CVE-2026-137123) - *(CVE.org)*
-- [CVE-2026-137123](https://nvd.nist.gov/vuln/detail/CVE-2026-137123) - *(NVD)*
-- [CVE-2026-135650](https://www.cve.org/CVERecord?id=CVE-2026-135650) - *(CVE.org)*
-- [CVE-2026-135650](https://nvd.nist.gov/vuln/detail/CVE-2026-135650) - *(NVD)*
+- [Here are all the new features Microsoft added to Teams in October and November 2026](https://www.neowin.net/news/here-are-all-the-new-features-microsoft-added-to-teams-in-october-and-november-2026/?utm_source=rss) - *(Neowin)*
+- [Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers](https://cybersecuritynews.com/4everable2shell-flaw/) - *(CybersecurityNews)*
+- [Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks](https://cybersecuritynews.com/hackers-use-ai-to-exploit/) - *(CybersecurityNews)*
+- [Website owners have until March to avoid a Chrome security warning](https://www.neowin.net/news/website-owners-have-until-march-to-avoid-a-chrome-security-warning/?utm_source=rss) - *(Neowin)*
+- [CVE-2026-138160](https://nvd.nist.gov/vuln/detail/CVE-2026-138160) - *(NVD)*
+- [CVE-2026-138160](https://www.cve.org/CVERecord?id=CVE-2026-138160) - *(CVE.org)*
+- [CVE-2026-138159](https://nvd.nist.gov/vuln/detail/CVE-2026-138159) - *(NVD)*
+- [CVE-2026-138159](https://www.cve.org/CVERecord?id=CVE-2026-138159) - *(CVE.org)*
+- [CVE-2026-138158](https://www.cve.org/CVERecord?id=CVE-2026-138158) - *(CVE.org)*
+- [CVE-2026-138158](https://nvd.nist.gov/vuln/detail/CVE-2026-138158) - *(NVD)*
 
