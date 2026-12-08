@@ -1,22 +1,22 @@
 {
-  "generated_utc": "2026-12-04T19:34:57.078378+00:00",
-  "date": "2026-12-04",
+  "generated_utc": "2026-12-08T00:17:37.070406+00:00",
+  "date": "2026-12-08",
   "lookback_hours": 25,
   "source_status": [
     {
       "name": "CISA Cyber Advisories",
       "status": "OK",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Microsoft 365 Roadmap",
       "status": "OK",
-      "count": 14
+      "count": 0
     },
     {
       "name": "Microsoft Intune What's New",
       "status": "OK",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Windows IT Pro Blog",
@@ -36,18 +36,17 @@
     {
       "name": "BleepingComputer",
       "status": "OK",
-      "count": 3
+      "count": 6
     },
     {
       "name": "Neowin",
-      "status": "Error",
-      "count": 0,
-      "message": "403 Client Error: Forbidden for url: https://www.neowin.net/news/rss/"
+      "status": "OK",
+      "count": 4
     },
     {
       "name": "The Hacker News",
       "status": "OK",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Krebs on Security",
@@ -99,208 +98,152 @@
   "items": {
     "high_alert": [
       {
-        "fingerprint": "12ea1ff8d7d5",
-        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-        "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "fingerprint": "48a3a7d55661",
+        "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
         "source": "BleepingComputer",
-        "published": "2026-12-04T19:18:19+00:00",
-        "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+        "published": "2026-12-07T22:32:02+00:00",
+        "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
         "category": "high_alert"
       },
       {
-        "fingerprint": "c3e3b068b615",
-        "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+        "fingerprint": "bcee7a25b2a4",
+        "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+        "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+        "source": "The Hacker News",
+        "published": "2026-12-07T16:12:42+00:00",
+        "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "6ba39918499d",
+        "title": "CVE-2026-125690/TV-2026-1017: TeamViewer warns deadly CVSS 10 flaw allows hack over internet",
+        "link": "https://www.neowin.net/news/cve-2026-125690tv-2026-1017-teamviewer-warns-deadly-cvss-10-flaw-allows-hack-over-internet/?utm_source=rss",
+        "source": "Neowin",
+        "published": "2026-12-07T15:48:02+00:00",
+        "summary": "TeamViewer has sounded the alarm on a new remote code execution flaw that essentially lets threat actors hack your Windows, Mac, or Linux system over network. Here are the details. Read more...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "b230c98b6c0b",
+        "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+        "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
         "source": "BleepingComputer",
-        "published": "2026-12-04T14:15:23+00:00",
-        "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+        "published": "2026-12-07T15:00:10+00:00",
+        "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
         "category": "high_alert"
       },
       {
-        "fingerprint": "5ac42337a5b8",
-        "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-        "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+        "fingerprint": "72dfbd0e9868",
+        "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+        "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
         "source": "The Hacker News",
-        "published": "2026-12-04T07:08:57+00:00",
-        "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+        "published": "2026-12-07T12:56:26+00:00",
+        "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
         "category": "high_alert"
       },
       {
-        "fingerprint": "d02525c7a6c3",
-        "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-        "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+        "fingerprint": "f9d317cc9fcc",
+        "title": "TeamViewer urges customers to patch max severity RCE chain",
+        "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+        "source": "BleepingComputer",
+        "published": "2026-12-07T12:21:42+00:00",
+        "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "450bcfe48871",
+        "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-07T12:00:00+00:00",
+        "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "c7c0c0202b77",
+        "title": "Microsoft warns of exploited Exchange Server SE zero-day in OWA",
+        "link": "https://www.neowin.net/news/microsoft-warns-of-exploited-exchange-server-se-zero-day-in-owa/?utm_source=rss",
+        "source": "Neowin",
+        "published": "2026-12-07T10:14:01+00:00",
+        "summary": "Microsoft has disclosed an actively exploited Exchange Server SE flaw (CVE-2026-145693, CVSS 9.3) that lets a crafted email run JavaScript in OWA. A patch is coming, but mitigations exist now. Read more...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "962906c2e3b7",
+        "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "published": "2026-12-07T09:34:17+00:00",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "40c089b511c2",
+        "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "published": "2026-12-07T08:30:41+00:00",
+        "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "de944069f08e",
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
         "source": "The Hacker News",
-        "published": "2026-12-04T04:19:14+00:00",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+        "published": "2026-12-07T06:16:21+00:00",
+        "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "2176c510e944",
+        "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+        "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+        "source": "The Hacker News",
+        "published": "2026-12-07T05:42:14+00:00",
+        "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
         "category": "high_alert"
       }
     ],
     "bad_updates": [],
-    "upcoming_changes": [
-      {
-        "fingerprint": "008b6b34ca86",
-        "title": "Outlook: Calendar Lock Screen Widget for iOS",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582705",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "Stay on top of your day with the new Outlook calendar widget for the iPhone and iPad lock screen. See what your next meeting is, when it starts, and where it is at a glance, without opening Outlook. Tap the widget to go straight to the meeting or your calendar. GA date: January CY2027",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "7cbc9fde3976",
-        "title": "Outlook: Prepare with Copilot from a Meeting Invitation",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582703",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "Get ready for your meetings without leaving your inbox. When you open an email with a meeting invitation, you'll see a Copilot card at the top of the message. Tap it to get a short meeting brief of 3–4 key points based on related emails, documents and chats you can access. If you want more detail, you can continue the conversation in chat. More info: https://support.microsoft.com/en-us/outlook/...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "fe029c2545a9",
-        "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent. GA date: January CY2027 Preview date: December CY2026",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "e618ae96e16d",
-        "title": "Microsoft Edge: “Fix an issue” experience in Edge Settings",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582586",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "Microsoft Edge is introducing a new troubleshooting experience in Settings. Enterprise users signed into Edge with a personal Microsoft Account (MSA) can describe an issue and, with their consent, Edge can use relevant browser diagnostic and settings information to identify potential causes and suggest next steps. Admins can control availability to this feature using the PreventDataCollectionFo...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "a1fac470b527",
-        "title": "Outlook: Custom MailTips",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582585",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "Outlook for iOS and Android will support custom MailTips configured by your organization in Exchange Online. These messages provide users with additional information about recipients while composing an email, helping them make informed decisions before sending. GA date: January CY2027",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "ecec5f43b86d",
-        "title": "Dynamics 365 Project Operations: Subcontract PO enhancement - Reversals",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582584",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "This enhancement improves subcontract reversal processing in Project Operations integrated with Finance. When a subcontract-related project actual is reversed, the system handles the associated subcontract receipt and product receipt based on their current processing status. This includes removing or correcting receipt information when applicable and preventing downstream receipt or invoice pro...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "d25fff27bb99",
-        "title": "Dynamics 365 Project Operations: Shorten or extend bookings for project team members",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582576",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "Overview This feature enables project managers and resource managers to easily extend or shorten existing resource bookings when project timelines change. The system automatically adjusts booked hours for the updated date range, considering the resource's working calendar, availability, and booking allocation method. How to Use the Feature Navigate to Projects > Team and select one or more proj...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "ae392454b30e",
-        "title": "Dynamics 365 Project Operations: Update booking duration for project team members",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582575",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "Overview This feature enables project managers and resource managers to increase or decrease the booked hours of project team members (keeping booking dates unchanged) directly from the Team tab of a project. Users can specify a new total duration, choose how hours should be redistributed, and preview the impact before applying changes. How to Use the Feature Navigate to Projects > Team and sel...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "47c804475761",
-        "title": "Dynamics 365 Contact Center: Contact Center actions on AI agent non-responsiveness",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582566",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "Conversation continuity for Digital Messaging – AI agent non-response timeout rules This feature keeps messaging conversations from stalling when an AI agent has a glitch or fails to respond. Admins set a timer for Contact Center to monitor responsiveness from an AI agent. If an AI agent fails to respond to the customer within the allocated time, Contact Center can send informational messages a...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "ac8eb5653146",
-        "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582559",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copilot & Cowork DLP policy and choose the \"Restrict Copilot from processing content\" action. Content...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "47a96f538cea",
-        "title": "Microsoft Edge: Private on-device translation for webpages",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582260",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "Microsoft Edge can now translate webpages on your device. Users choose supported language pairs in Settings > Languages and download the language models. For the selected pairs, webpage text and translated output stay on the device. Admins can manage this with the TranslateEnabled policy and the new TranslationAllowedTypes policy. GA date: February CY2027",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "2cf99c700e67",
-        "title": "Microsoft Edge: Qualified website identity information",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582257",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "Microsoft Edge will support Qualified Website Authentication Certificates (QWACs), allowing users to view verified organization identity information in Page Info for websites that successfully complete qualified certificate verification. This provides additional website identity information alongside existing HTTPS connection security. GA date: January CY2027",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "f90704c00677",
-        "title": "Dynamics 365 Contact Center: View performance metrics from QAA and impact on business KPIs",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580873",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "See how the Quality Assurance Agent is performing across your contact center. Supervisors and admins get metrics such as the number of conversations evaluated, the average quality score, and the conversations that fall below the quality threshold and need attention. These insights help teams track quality over time and focus on the conversations that matter most. GA date: December CY2026",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "fa9f85d86516",
-        "title": "Microsoft Copilot (Microsoft 365): Business Skill learning from your system",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579976",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-04T00:17:04+00:00",
-        "summary": "Turn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to your organization—not generic templates. Instead of building every business skill from scratch, you can unlock the knowledge you’ve already...",
-        "category": "upcoming_changes"
-      }
-    ],
-    "official_news": [
-      {
-        "fingerprint": "8ef124377b96",
-        "title": "Learn about using Intune to manage Microsoft Defender settings on devices that aren't enrolled with Intune - Microsoft Intune",
-        "link": "https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/security-settings-management",
-        "source": "Microsoft Intune What's New",
-        "published": "2026-12-04T08:34:00+00:00",
-        "summary": "Learn how to use Intune endpoint security policies to manage Microsoft Defender for Endpoint on devices that are not enrolled with Intune Summarize this article for me In this article When you integrate Microsoft Intune with Microsoft Defender for Endpoint, you can use Intune endpoint security policies to manage the Defender security settings on.",
-        "category": "official_news"
-      }
-    ],
+    "upcoming_changes": [],
+    "official_news": [],
     "community_buzz": [
       {
-        "fingerprint": "688b91780452",
-        "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-        "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-        "source": "The Hacker News",
-        "published": "2026-12-04T16:16:11+00:00",
-        "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "9536d67e17b1",
-        "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-        "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+        "fingerprint": "c99e0c1289b7",
+        "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
         "source": "BleepingComputer",
-        "published": "2026-12-04T07:37:14+00:00",
-        "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+        "published": "2026-12-07T22:15:18+00:00",
+        "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "a7dd385a1768",
-        "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-        "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+        "fingerprint": "b7c87a837e8e",
+        "title": "Monash IVF patients' sensitive health data leaked after criminals exploit website flaw",
+        "link": "https://www.neowin.net/news/monash-ivf-patients-sensitive-health-data-leaked-after-criminals-exploit-website-flaw/?utm_source=rss",
+        "source": "Neowin",
+        "published": "2026-12-07T08:56:01+00:00",
+        "summary": "Reproductive health services provider Monash IVF disclosed a data breach that affected the sensitive information of some of its patients. Here's what you need to know. Read more...",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "a815e748c24f",
+        "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+        "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
         "source": "The Hacker News",
-        "published": "2026-12-04T07:26:58+00:00",
-        "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
+        "published": "2026-12-07T08:28:10+00:00",
+        "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "44d2bb6afe0c",
+        "title": "Online scam uses AI-generated celebrity images, PWAs to push unlicensed casino apps",
+        "link": "https://www.neowin.net/news/online-scam-uses-ai-generated-celebrity-images-pwas-to-push-unlicensed-casino-apps/?utm_source=rss",
+        "source": "Neowin",
+        "published": "2026-12-07T05:54:01+00:00",
+        "summary": "A cybersecurity company recently discovered an online scam that uses AI-generated images of celebrities to promote online casinos. It also uses PWAs to bypass security warnings. Read more...",
         "category": "community_buzz"
       }
     ]
