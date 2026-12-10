@@ -1,17 +1,17 @@
 {
-  "generated_utc": "2026-12-08T22:11:26.529443+00:00",
-  "date": "2026-12-08",
+  "generated_utc": "2026-12-10T01:15:52.658087+00:00",
+  "date": "2026-12-10",
   "lookback_hours": 25,
   "source_status": [
     {
       "name": "CISA Cyber Advisories",
       "status": "OK",
-      "count": 9
+      "count": 1
     },
     {
       "name": "Microsoft 365 Roadmap",
       "status": "OK",
-      "count": 9
+      "count": 6
     },
     {
       "name": "Microsoft Intune What's New",
@@ -26,7 +26,7 @@
     {
       "name": "Microsoft Security Blog",
       "status": "OK",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Microsoft Entra Blog",
@@ -36,22 +36,22 @@
     {
       "name": "BleepingComputer",
       "status": "OK",
-      "count": 10
+      "count": 4
     },
     {
       "name": "Neowin",
       "status": "OK",
-      "count": 5
+      "count": 2
     },
     {
       "name": "The Hacker News",
       "status": "OK",
-      "count": 4
+      "count": 8
     },
     {
       "name": "Krebs on Security",
       "status": "OK",
-      "count": 0
+      "count": 1
     },
     {
       "name": "The Old New Thing",
@@ -98,353 +98,208 @@
   "items": {
     "high_alert": [
       {
-        "fingerprint": "945caa21290f",
-        "title": "New macOS malware hides remote access behind virtual display",
-        "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+        "fingerprint": "46bf74e953f2",
+        "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+        "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
         "source": "BleepingComputer",
-        "published": "2026-12-08T18:55:03+00:00",
-        "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+        "published": "2026-12-09T15:52:58+00:00",
+        "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
         "category": "high_alert"
       },
       {
-        "fingerprint": "a5f87dc53648",
-        "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+        "fingerprint": "eb4bc428a45a",
+        "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+        "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+        "source": "The Hacker News",
+        "published": "2026-12-09T14:54:01+00:00",
+        "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "95ecbd5dfb5a",
+        "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+        "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+        "source": "The Hacker News",
+        "published": "2026-12-09T14:27:04+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "5058740e51be",
+        "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-09T12:00:00+00:00",
+        "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability CVE-2026-131530 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code ...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "171eff892713",
+        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+        "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+        "source": "The Hacker News",
+        "published": "2026-12-09T11:26:24+00:00",
+        "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "374f8cf09c3e",
+        "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+        "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
         "source": "BleepingComputer",
-        "published": "2026-12-08T15:01:11+00:00",
-        "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+        "published": "2026-12-09T11:00:00+00:00",
+        "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
         "category": "high_alert"
       },
       {
-        "fingerprint": "c946ceb6d1f6",
-        "title": "Siemens Mendix OIDC Provider",
-        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-        "source": "CISA Cyber Advisories",
-        "published": "2026-12-08T12:00:00+00:00",
-        "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provider are affected: Mendix OIDC Provider (Mendix 10 compatible) vers:intdot/<6.0.0 (CVE-2026-124981)...",
+        "fingerprint": "8210ed40fb2e",
+        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+        "source": "BleepingComputer",
+        "published": "2026-12-09T09:00:37+00:00",
+        "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
         "category": "high_alert"
       },
       {
-        "fingerprint": "a6963c9cc5e7",
-        "title": "CISA Malcolm",
-        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-        "source": "CISA Cyber Advisories",
-        "published": "2026-12-08T12:00:00+00:00",
-        "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.10.0 (CVE-2026-117672, CVE-2026-129519, CVE-2026-130431, CVE-2026-131908, CVE-2026-133559, CVE-2026-133567, CVE-2026-1...",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "e0040646b499",
-        "title": "Siemens Desigo CC, Siveillance Control",
-        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-        "source": "CISA Cyber Advisories",
-        "published": "2026-12-08T12:00:00+00:00",
-        "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and ...",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "b544ec33cfcc",
-        "title": "CEFALY Connected",
-        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-        "source": "CISA Cyber Advisories",
-        "published": "2026-12-08T12:00:00+00:00",
-        "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1 Vulnerability Use of Hard-coded Credentials Background Critical Infrastructure Sect...",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "fa984af85011",
-        "title": "Siemens Industrial Edge Management Pro/Virtual",
-        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-        "source": "CISA Cyber Advisories",
-        "published": "2026-12-08T12:00:00+00:00",
-        "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Including Java runtimes bundled inside products. - Intel and AMD chips are affecte...",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "c48918f3c95a",
-        "title": "Siemens Industrial Edge",
-        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-        "source": "CISA Cyber Advisories",
-        "published": "2026-12-08T12:00:00+00:00",
-        "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Edge are affected: Industrial Edge Cloud Device (IECD)...",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "e7b258c9b108",
-        "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-        "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-        "source": "The Hacker News",
-        "published": "2026-12-08T11:20:18+00:00",
-        "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "c9e459ca1bbc",
-        "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-        "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-        "source": "The Hacker News",
-        "published": "2026-12-08T06:10:57+00:00",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "e12a00aee318",
-        "title": "Cybercriminals promote fake ChatGPT, OpenVPN apps on GitHub to push ClickFix infostealer",
-        "link": "https://www.neowin.net/news/cybercriminals-promote-fake-chatgpt-openvpn-apps-on-github-to-push-clickfix-infostealer/?utm_source=rss",
+        "fingerprint": "6d0fac2c435e",
+        "title": "Microsoft outs KB5137299, KB5137282 to patch CVE-2026-142748 ASP.NET remote code flaw",
+        "link": "https://www.neowin.net/news/microsoft-outs-kb5137299-kb5137282-to-patch-cve-2026-142748-aspnet-remote-code-flaw/?utm_source=rss",
         "source": "Neowin",
-        "published": "2026-12-08T02:58:01+00:00",
-        "summary": "Think twice before downloading that app from a GitHub repository, as it might infect your computer with malware. Here's what you need to know about this campaign. Read more...",
+        "published": "2026-12-09T08:14:01+00:00",
+        "summary": "Microsoft rolls out KB5137299, KB5137282, and more patches to address a critical ASP.NET remote code execution vulnerability, CVE-2026-142748. Read more...",
         "category": "high_alert"
       },
       {
-        "fingerprint": "48a3a7d55661",
-        "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-        "source": "BleepingComputer",
-        "published": "2026-12-07T22:32:02+00:00",
-        "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+        "fingerprint": "1c6cc0185da2",
+        "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+        "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+        "source": "The Hacker News",
+        "published": "2026-12-09T06:42:54+00:00",
+        "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "34f5e9331afd",
+        "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+        "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+        "source": "The Hacker News",
+        "published": "2026-12-09T06:22:36+00:00",
+        "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "e0f94b701f63",
+        "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+        "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+        "source": "Krebs on Security",
+        "published": "2026-12-09T00:42:14+00:00",
+        "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
         "category": "high_alert"
       }
     ],
     "bad_updates": [
       {
-        "fingerprint": "0c02e6598276",
-        "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+        "fingerprint": "e5a6ffd7d5a9",
+        "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
         "source": "BleepingComputer",
-        "published": "2026-12-08T19:55:16+00:00",
-        "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+        "published": "2026-12-09T11:56:28+00:00",
+        "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
         "category": "bad_updates"
       }
     ],
     "upcoming_changes": [
       {
-        "fingerprint": "86247e361264",
-        "title": "Microsoft Purview: DLP for Microsoft Foundry agents",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582698",
+        "fingerprint": "c52fa7d99527",
+        "title": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583106",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-08T00:19:29+00:00",
-        "summary": "Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Foundry. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and supported tool calls and tool results. Policy matches and actions appear in DLP alerts and Activity Explore...",
+        "published": "2026-12-10T00:09:47+00:00",
+        "summary": "When you ask Microsoft Copilot in SharePoint to create an HTML report or dashboard from files in a document library or from a list, Copilot now applies a built-in design skill automatically. Reports get a consistent, professional look: clean layouts, color used to show status and meaning, accessible charts, and clearly formatted numbers. If your organization or site already provides its own des...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "3881515096d0",
-        "title": "OneNote: Dark Mode in OneNote for the web",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582579",
+        "fingerprint": "e5d598600247",
+        "title": "Microsoft 365 Apps: Cloud Update – Improvements to update delivery and rollout scheduling",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582983",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-08T00:19:29+00:00",
-        "summary": "Users can turn on Dark Mode in OneNote for the web from View > Dark Mode. The ribbon, navigation pane and page switch to a dark color scheme, text and ink colors are adjusted so they stay readable, and OneNote remembers each user's choice. Notebook content is not changed. GA date: January CY2027",
+        "published": "2026-12-10T00:09:47+00:00",
+        "summary": "Cloud Update is introducing improvements to policy delivery and update scheduling, making rollouts more predictable and giving IT admins more control over timing. Here is what this means for you: Updates start sooner: Each device will receive its update schedule in advance, so updates can start immediately on the scheduled start date, without waiting for policy generation and device check-in. T...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "0b2d13d0a824",
-        "title": "Microsoft Teams: Spot network issues before your Teams event with expanded support for 1080p resolution",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582565",
+        "fingerprint": "a887d8766afd",
+        "title": "Microsoft Edge: Skills Recorder",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582978",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-08T00:19:29+00:00",
-        "summary": "Check whether your network is ready for your next Teams event at the resolution you plan to use. IT admins can now choose between 720p and 1080p (4 Mbps) when scheduling a silent test for Teams events in the Teams admin center. This helps you assess bandwidth needs, evaluate network performance, and identify potential issues before the event. GA date: January CY2027",
+        "published": "2026-12-10T00:09:47+00:00",
+        "summary": "Teach Copilot Cowork a repeatable browser workflow by demonstrating it in Microsoft Edge. Skills Recorder turns your actions into a reusable personal skill that you can review, save, and ask Cowork to run later. GA date: March CY2027 Preview date: December CY2026",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "6882249bbd62",
-        "title": "Planner: Measurable goals in Microsoft Planner",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581741",
+        "fingerprint": "a07c54cc33c4",
+        "title": "Microsoft Teams: Drag and Drop Video Participants in a meeting",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582831",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-08T00:19:29+00:00",
-        "summary": "Define and track measurable outcomes for your goals in Planner. Set initial, target, current, and aspirational values, and capture progress updates in Notes. View current values directly in the Goals grid, open goal details to make updates, and include the new fields when exporting goals to Excel. GA date: December CY2026",
+        "published": "2026-12-10T00:09:47+00:00",
+        "summary": "Meeting participants can now drag and drop video tiles on the main meeting stage to rearrange the order in which people appear. This lets you keep the people who matter most to the conversation in view. Changes apply only to your view and don't affect what other attendees see.\" GA date: March CY2027",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "4936f8db7bd8",
-        "title": "SharePoint: SharePoint setting modernization",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581730",
+        "fingerprint": "3e68496958aa",
+        "title": "Dynamics 365 Finance: Recipient generated electronic self-billed invoices in India",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582699",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-08T00:19:29+00:00",
-        "summary": "Classic SharePoint site settings pages will be updated to match the modern SharePoint visual style. As part of this update, the Site Settings page will use a two-level menu instead of a list of links, making it easier for you to find settings by category. The settings and the data behind them won’t change. GA date: March CY2027",
+        "published": "2026-12-10T00:09:47+00:00",
+        "summary": "Starting from 01 January 2027, taxpayers in India must submit electronic invoices on behalf of their vendors for any acquisitions from unregistered Indian suppliers or when ordering services from foreign suppliers. GA date: December CY2026",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "7cd71b10823d",
-        "title": "Dynamics 365 Contact Center: Queued webhook recovery for messaging API",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580882",
+        "fingerprint": "a0723d3ef1f2",
+        "title": "Dynamics 365 Project Operations: Expense Agent using MCP & business skills",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581897",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-08T00:19:29+00:00",
-        "summary": "Queued webhook recovery enables messaging API customers to receive and process messages sent by their contact center representatives while the customer's webhook service was offline. When a customer's webhook service stops responding, Dynamics 365 Contact Center will queue any pending messages for up to 72 hours, automatically sending them when we detect that the webhook service is available ag...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "1d25860a7c14",
-        "title": "Dynamics 365 Contact Center: Contact Center Workspace Embedded experience",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580461",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-08T00:19:29+00:00",
-        "summary": "Contact Center Workspace is a new, performance-oriented experience that embeds in a customer’s CRM, including Salesforce. Rebuilt from the ground up around contact center workflows, it brings incoming requests, active sessions, customer context, and transfers into one streamlined interface. By reducing interface wait times and navigation, it helps representatives manage multiple conversations a...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "bbdd74390779",
-        "title": "Microsoft Contact Center Intelligence: conversational agent builder",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=575273",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-08T00:18:46+00:00",
-        "summary": "The new Contact Center Intelligence Conversational Agent Builder provides an end-to-end experience for creating and managing omnichannel conversational agents across voice and chat. Makers can author, test, evaluate, deploy, and monitor agents through a purpose-built conversational AI experience accessible from both Contact Center Intelligence and Microsoft Copilot Studio. Agents can combine ge...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "e624313e8d5f",
-        "title": "Microsoft Copilot (Microsoft 365): Dataverse Data Available in Agent Builder Declarative Agents",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573289",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-08T00:18:46+00:00",
-        "summary": "Makers can now select Power Apps and Dynamics 365 data as a knowledge data source when creating and editing Declarative Agents built in Agent Builder. GA date: November CY2026 Preview date: September CY2026",
+        "published": "2026-12-10T00:09:47+00:00",
+        "summary": "The Expense Agent in Dynamics 365 Project Operations takes the manual work out of expense reporting by automatically creating, itemizing and matching expenses. With MCP and business skills, you can also manage your expenses by chatting with an assistant on Microsoft Teams. Employees can now spend less time managing expenses, and finance teams can get more accurate, policy-ready expense reports ...",
         "category": "upcoming_changes"
       }
     ],
-    "official_news": [
-      {
-        "fingerprint": "e83685c19f5f",
-        "title": "ClickFix campaign targets crypto users with AI coding agent",
-        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-        "source": "Microsoft Security Blog",
-        "published": "2026-12-08T19:31:32+00:00",
-        "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog .",
-        "category": "official_news"
-      },
-      {
-        "fingerprint": "0bdb3305272e",
-        "title": "Windows 10 KB5134642 December 2026 Patch Tuesday now available to download",
-        "link": "https://www.neowin.net/news/windows-10-kb5134642-december-2026-patch-tuesday-now-available-to-download/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-12-08T18:22:06+00:00",
-        "summary": "Microsoft has released the December 2026 Patch Tuesday cumulative updates for Windows 10 under KB5134642. Read more...",
-        "category": "official_news"
-      },
-      {
-        "fingerprint": "a4e70c150723",
-        "title": "Windows 11 Patch Tuesday updates KB5135566 and KB5135564 are now available to download",
-        "link": "https://www.neowin.net/news/windows-11-patch-tuesday-updates-kb5135566-and-kb5135564-are-now-available-to-download/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-12-08T18:06:43+00:00",
-        "summary": "Microsoft just released December Patch Tuesday updates KB5135566 and KB5135564 for Windows 11. See what's included: Read more...",
-        "category": "official_news"
-      },
-      {
-        "fingerprint": "76d34cd0b8da",
-        "title": "Hitachi Energy RTU500 series CMU",
-        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-        "source": "CISA Cyber Advisories",
-        "published": "2026-12-08T12:00:00+00:00",
-        "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation. The following versions of Hitachi Energy RTU500 series CMU ar...",
-        "category": "official_news"
-      },
-      {
-        "fingerprint": "1539552a7be1",
-        "title": "Schneider Electric Oracle Java SE and OpenJDK",
-        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-        "source": "CISA Cyber Advisories",
-        "published": "2026-12-08T12:00:00+00:00",
-        "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments. Our cybersecurity team is actively investigating the impact of the vulnerab...",
-        "category": "official_news"
-      },
-      {
-        "fingerprint": "c9d539164843",
-        "title": "Siemens Mendix Runtime",
-        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-        "source": "CISA Cyber Advisories",
-        "published": "2026-12-08T12:00:00+00:00",
-        "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mi...",
-        "category": "official_news"
-      },
-      {
-        "fingerprint": "b63c45dcc777",
-        "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-        "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-        "source": "BleepingComputer",
-        "published": "2026-12-08T11:35:20+00:00",
-        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
-        "category": "official_news"
-      }
-    ],
+    "official_news": [],
     "community_buzz": [
       {
-        "fingerprint": "6c5598f23f4f",
-        "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-        "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-        "source": "BleepingComputer",
-        "published": "2026-12-08T21:55:55+00:00",
-        "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "117be269caf4",
-        "title": "Microsoft fixes SQL Server and PxHlpa64.sys driver bugs in the Windows 11 KB5135566 update",
-        "link": "https://www.neowin.net/news/microsoft-fixes-sql-server-and-pxhlpa64sys-driver-bugs-in-the-windows-11-kb5135566-update/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-12-08T20:10:02+00:00",
-        "summary": "Windows users are getting relief from two frustrating bugs, but those still stuck in recovery mode may have to wait for Microsoft's next move. Read more...",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "b6a742319a22",
-        "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-        "source": "BleepingComputer",
-        "published": "2026-12-08T19:03:53+00:00",
-        "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "bcc583f4801c",
-        "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-        "source": "BleepingComputer",
-        "published": "2026-12-08T18:41:02+00:00",
-        "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "f30df9ce700c",
-        "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-        "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-        "source": "BleepingComputer",
-        "published": "2026-12-08T16:41:24+00:00",
-        "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "e5ccd830c804",
-        "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-        "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+        "fingerprint": "5d0a82207db1",
+        "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+        "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
         "source": "The Hacker News",
-        "published": "2026-12-08T16:41:03+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+        "published": "2026-12-09T17:28:54+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "15bec43ff56e",
-        "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-        "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+        "fingerprint": "fee8b800554a",
+        "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+        "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
         "source": "The Hacker News",
-        "published": "2026-12-08T13:31:48+00:00",
-        "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
+        "published": "2026-12-09T11:07:42+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "ce273ee1cf5e",
-        "title": "Aussie supermarket chain Woolworths shuts down online shopping after second cyberattack",
-        "link": "https://www.neowin.net/news/aussie-supermarket-chain-woolworths-shuts-down-online-shopping-after-second-cyberattack/?utm_source=rss",
+        "fingerprint": "4b688aa6e06a",
+        "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+        "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+        "source": "The Hacker News",
+        "published": "2026-12-09T06:22:09+00:00",
+        "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "66d325253970",
+        "title": "Windows 11 Patch Tuesday update KB5135566 fails to install for some users",
+        "link": "https://www.neowin.net/news/windows-11-patch-tuesday-update-kb5135566-fails-to-install-for-some-users/?utm_source=rss",
         "source": "Neowin",
-        "published": "2026-12-08T09:58:01+00:00",
-        "summary": "Australian supermarket giant Woolworths has shut down its online shopping platform after detecting a new cybersecurity incident. Here's what you need to know. Read more...",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "274a5b200a4a",
-        "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-        "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-        "source": "BleepingComputer",
-        "published": "2026-12-08T07:36:09+00:00",
-        "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+        "published": "2026-12-09T00:42:02+00:00",
+        "summary": "Patch Tuesday is causing trouble for Windows 11 users once again, with some encountering the same installation errors as last month. Read more...",
         "category": "community_buzz"
       }
     ]
