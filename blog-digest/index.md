@@ -12,6 +12,7 @@ This archive stores the raw markdown generated for each weekly digest run.
 - Historical files are append-only and keep the timestamp in the filename.
 
 ## Runs
+- [weekly-digest-2026-12-12_06-51-19Z.md](./weekly-digest-2026-12-12_06-51-19Z.md)
 - [weekly-digest-2026-12-11_06-53-13Z.md](./weekly-digest-2026-12-11_06-53-13Z.md)
 - [weekly-digest-2026-12-10_04-49-10Z.md](./weekly-digest-2026-12-10_04-49-10Z.md)
 - [weekly-digest-2026-12-09_04-36-33Z.md](./weekly-digest-2026-12-09_04-36-33Z.md)
