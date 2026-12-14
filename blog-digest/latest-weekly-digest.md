@@ -1,33 +1,30 @@
-# Security Digest - December 13, 2026
+# Security Digest - December 14, 2026
 
 Daily security intelligence briefing for infrastructure and endpoint management teams. Consolidated from authoritative research, vendor advisories, and community discussions.
 
-- **Generated (UTC):** 2026-12-13 05:26:45 +00:00
+- **Generated (UTC):** 2026-12-14 04:44:22 +00:00
 - **Lookback window:** 7 days
 
 ## 🚀 Top Research & Advisories
 - *No high-priority security research detected in this window.*
-## 🛡 Security Ops
-- **[CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations](https://cybersecuritynews.com/artex-ai/)** - *(CybersecurityNews)*
-  Review sensor guidance and deployment posture.
+## 💻 AppSec
+- **[CVE-2026-142121](https://nvd.nist.gov/vuln/detail/CVE-2026-142121)** - *(NVD)*
+  Monitor developer tool vulnerabilities and supply chain risks.
 
 ## 🛠 Infrastructure & Endpoint Control
-- **[Admin favorite Windows 11 PE tool gets major version upgrade, works on unsupported PCs](https://www.neowin.net/news/admin-favorite-windows-11-pe-tool-gets-major-version-upgrade-works-on-unsupported-pcs/?utm_source=rss)** - *(Neowin)*
+- **[CVE-2026-130415](https://www.cve.org/CVERecord?id=CVE-2026-130415)** - *(CVE.org)*
+  Validate Edge/WebView2 coverage; refresh managed package.
+
+- **[Get Windows 11 Pro + Office Professional Plus 2024 for cheap](https://www.neowin.net/deals/get-windows-11-pro--office-professional-plus-2024-for-cheap/?utm_source=rss)** - *(Neowin)*
   Validate workstation security baseline and update compliance.
 
 - **[Microsoft admits Windows 11 December KB5135566 install fails linked to previous update](https://www.neowin.net/news/microsoft-admits-windows-11-december-kb5135566-install-fails-linked-to-previous-update/?utm_source=rss)** - *(Neowin)*
   Validate workstation security baseline and update compliance.
 
-- **[Microsoft releases out-of-band updates KB5143899 and KB5143901 for Windows 11](https://www.neowin.net/news/microsoft-releases-out-of-band-updates-kb5143899-and-kb5143901-for-windows-11/?utm_source=rss)** - *(Neowin)*
-  Evaluate update rings and expedite actions if needed. Validate workstation security baseline and update compliance.
-
-- **[Microsoft releases three new free wallpaper collections for Windows 11](https://www.neowin.net/news/microsoft-releases-three-new-free-wallpaper-collections-for-windows-11/?utm_source=rss)** - *(Neowin)*
-  Validate workstation security baseline and update compliance.
-
 - **[Microsoft Weekly: December Patch Tuesday, emergency updates, and GTA VI on Samsung TVs](https://www.neowin.net/news/microsoft-weekly-december-patch-tuesday-emergency-updates-and-gta-vi-on-samsung-tvs/?utm_source=rss)** - *(Neowin)*
   Evaluate update rings and expedite actions if needed.
 
-- **[Windows 11 Task Manager CPU speed bug confirmed by Microsoft](https://www.neowin.net/news/windows-11-task-manager-cpu-speed-bug-confirmed-by-microsoft/?utm_source=rss)** - *(Neowin)*
+- **[Windows 10 Enterprise LTSC 2021 and Server 2016 are losing support next month](https://www.neowin.net/news/windows-10-enterprise-ltsc-2021-and-server-2016-are-losing-support-next-month/?utm_source=rss)** - *(Neowin)*
   Validate workstation security baseline and update compliance.
 
 ## 🩹 Patch Tuesday & Update Experience
@@ -35,14 +32,14 @@ Daily security intelligence briefing for infrastructure and endpoint management 
   Microsoft acknowledges Windows 11&#039;s December KB5135566 installation failures, revealing perhaps a surprising link to a previously released update. Read more...
 
 ## 🔍 Quick Links (Watch Items)
+- [Hackers Exploit NemesIIS Flaw via ARTEX to Access 80+ U.S. Govt Servers in 13 Hours](https://cybersecuritynews.com/nemesiis-exploit/) - *(CybersecurityNews)*
+- [Get Windows 11 Pro + Office Professional Plus 2024 for cheap](https://www.neowin.net/deals/get-windows-11-pro--office-professional-plus-2024-for-cheap/?utm_source=rss) - *(Neowin)*
+- [Ledger warns some Bitcoin users their funds may be at risk](https://www.neowin.net/news/ledger-warns-some-bitcoin-users-their-funds-may-be-at-risk/?utm_source=rss) - *(Neowin)*
 - [Microsoft Weekly: December Patch Tuesday, emergency updates, and GTA VI on Samsung TVs](https://www.neowin.net/news/microsoft-weekly-december-patch-tuesday-emergency-updates-and-gta-vi-on-samsung-tvs/?utm_source=rss) - *(Neowin)*
-- [pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks](https://cybersecuritynews.com/pgadmin-4/) - *(CybersecurityNews)*
-- [CVE-2026-137892](https://nvd.nist.gov/vuln/detail/CVE-2026-137892) - *(NVD)*
-- [CVE-2026-137892](https://www.cve.org/CVERecord?id=CVE-2026-137892) - *(CVE.org)*
-- [CVE-2026-137891](https://www.cve.org/CVERecord?id=CVE-2026-137891) - *(CVE.org)*
-- [CVE-2026-137891](https://nvd.nist.gov/vuln/detail/CVE-2026-137891) - *(NVD)*
-- [CVE-2026-137890](https://www.cve.org/CVERecord?id=CVE-2026-137890) - *(CVE.org)*
-- [CVE-2026-137890](https://nvd.nist.gov/vuln/detail/CVE-2026-137890) - *(NVD)*
-- [CVE-2026-136111](https://www.cve.org/CVERecord?id=CVE-2026-136111) - *(CVE.org)*
-- [CVE-2026-136111](https://nvd.nist.gov/vuln/detail/CVE-2026-136111) - *(NVD)*
+- [CVE-2026-142121](https://nvd.nist.gov/vuln/detail/CVE-2026-142121) - *(NVD)*
+- [CVE-2026-142121](https://www.cve.org/CVERecord?id=CVE-2026-142121) - *(CVE.org)*
+- [CVE-2026-142119](https://www.cve.org/CVERecord?id=CVE-2026-142119) - *(CVE.org)*
+- [CVE-2026-142119](https://nvd.nist.gov/vuln/detail/CVE-2026-142119) - *(NVD)*
+- [CVE-2026-142118](https://www.cve.org/CVERecord?id=CVE-2026-142118) - *(CVE.org)*
+- [CVE-2026-142118](https://nvd.nist.gov/vuln/detail/CVE-2026-142118) - *(NVD)*
 
