@@ -1,22 +1,22 @@
 {
-  "generated_utc": "2026-12-15T08:15:15.824043+00:00",
-  "date": "2026-12-15",
+  "generated_utc": "2026-12-16T04:55:36.949140+00:00",
+  "date": "2026-12-16",
   "lookback_hours": 25,
   "source_status": [
     {
       "name": "CISA Cyber Advisories",
       "status": "OK",
-      "count": 1
+      "count": 20
     },
     {
       "name": "Microsoft 365 Roadmap",
       "status": "OK",
-      "count": 9
+      "count": 13
     },
     {
       "name": "Microsoft Intune What's New",
       "status": "OK",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Windows IT Pro Blog",
@@ -36,22 +36,23 @@
     {
       "name": "BleepingComputer",
       "status": "OK",
-      "count": 5
+      "count": 4
     },
     {
       "name": "Neowin",
-      "status": "OK",
-      "count": 0
+      "status": "Error",
+      "count": 0,
+      "message": "403 Client Error: Forbidden for url: https://www.neowin.net/news/rss/"
     },
     {
       "name": "The Hacker News",
       "status": "OK",
-      "count": 7
+      "count": 4
     },
     {
       "name": "Krebs on Security",
       "status": "OK",
-      "count": 0
+      "count": 1
     },
     {
       "name": "The Old New Thing",
@@ -98,227 +99,397 @@
   "items": {
     "high_alert": [
       {
-        "fingerprint": "b8074967d315",
-        "title": "Official Windows Mailbird installer compromised to push malware",
-        "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+        "fingerprint": "081ced02b495",
+        "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+        "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "source": "Krebs on Security",
+        "published": "2026-12-16T03:00:29+00:00",
+        "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities ...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "fbd32e46584d",
+        "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+        "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
         "source": "BleepingComputer",
-        "published": "2026-12-14T20:59:49+00:00",
-        "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+        "published": "2026-12-15T20:00:03+00:00",
+        "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
         "category": "high_alert"
       },
       {
-        "fingerprint": "3532c5268399",
-        "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-        "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+        "fingerprint": "2ee600fd5a60",
+        "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+        "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
         "source": "The Hacker News",
-        "published": "2026-12-14T16:52:05+00:00",
-        "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
+        "published": "2026-12-15T12:35:00+00:00",
+        "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
         "category": "high_alert"
       },
       {
-        "fingerprint": "9f9a225c4ca8",
-        "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-        "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+        "fingerprint": "9eb8cd389e42",
+        "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "42010deb6f23",
+        "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cybe...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "1f498874dc9c",
+        "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the af...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "51138536368c",
+        "title": "Advance Care IP Nurse Call System",
+        "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerabilit...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "ec2452a39d19",
+        "title": "Siemens Private Mendix Platform",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and ...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "92dec6f4d633",
+        "title": "CISA Malcolm",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm <=26.09.0 (CVE-2026-140285, CVE-2026-140286, CVE-2026-140287, CVE-2026-140288, CVE-2026-140296, CVE-2026-140305, CVE-2026-140308, CVE-2026-140309, C...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "7bf6dea49f4b",
+        "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+        "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+        "source": "The Hacker News",
+        "published": "2026-12-15T09:27:30+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "392ef32a3aa3",
+        "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
         "source": "BleepingComputer",
-        "published": "2026-12-14T16:36:17+00:00",
-        "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "5803abe79114",
-        "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-        "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-        "source": "The Hacker News",
-        "published": "2026-12-14T15:37:39+00:00",
-        "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "c88d289ef396",
-        "title": "Backup is now a security control: Building the 2027 MSP stack",
-        "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-        "source": "BleepingComputer",
-        "published": "2026-12-14T15:01:11+00:00",
-        "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "682089c254e1",
-        "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-        "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-        "source": "The Hacker News",
-        "published": "2026-12-14T13:16:33+00:00",
-        "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "c15f4f2c874b",
-        "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-        "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-        "source": "The Hacker News",
-        "published": "2026-12-14T13:16:08+00:00",
-        "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "a6358b81bba7",
-        "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-        "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-        "source": "The Hacker News",
-        "published": "2026-12-14T10:59:08+00:00",
-        "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "3939ece4a01d",
-        "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-        "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-        "source": "The Hacker News",
-        "published": "2026-12-14T10:03:00+00:00",
-        "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "cd51a919c4c6",
-        "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-        "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-        "source": "The Hacker News",
-        "published": "2026-12-14T07:57:25+00:00",
-        "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+        "published": "2026-12-15T08:55:30+00:00",
+        "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
         "category": "high_alert"
       }
     ],
-    "bad_updates": [
-      {
-        "fingerprint": "bdd11508623f",
-        "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-        "source": "BleepingComputer",
-        "published": "2026-12-14T08:44:29+00:00",
-        "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
-        "category": "bad_updates"
-      }
-    ],
+    "bad_updates": [],
     "upcoming_changes": [
       {
-        "fingerprint": "b3983ee73ece",
-        "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583088",
+        "fingerprint": "9a7cc5150adf",
+        "title": "Microsoft Agent 365: FinOps - Agent value metrics",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583100",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-15T00:07:57+00:00",
-        "summary": "AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi‑turn, collaborative experience that spans site, page, list, and library creation, configuration, and consu...",
+        "published": "2026-12-16T00:25:33+00:00",
+        "summary": "Admins can view AI value and task completion rate metrics for agents in the Microsoft 365 admin center. The metrics appear in the agent registry and in a new Cost tab in agent details, allowing admins to compare what an agent costs with the work it completes. GA date: April CY2027 Preview date: February CY2027",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "05ccd0186c75",
-        "title": "Microsoft Teams: Detect third-party applications capturing Teams meeting audio",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582982",
+        "fingerprint": "9140560da52f",
+        "title": "SharePoint: Prompt Gallery in Copilot",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583101",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-15T00:07:57+00:00",
-        "summary": "Teams admins can enable detection of third-party applications capturing Teams meeting audio on participants' devices. This capability helps meeting participants identify potential unauthorized audio capture, improving awareness of meeting privacy risks and helping organizations protect sensitive meeting conversations. GA date: March CY2027",
+        "published": "2026-12-16T00:15:09+00:00",
+        "summary": "The Prompt Gallery in Copilot in SharePoint offers ready-to-use prompts for common SharePoint tasks. It helps users get started quickly, discover what Copilot can do across sites, pages, lists, and libraries, and customize prompts to fit their needs. Users can open the Prompt Gallery from the Copilot button in the bottom-right corner of SharePoint or the + button in the Copilot chat pane, then ...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "5963ac9e44c7",
-        "title": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582729",
+        "fingerprint": "8d095156e4aa",
+        "title": "Dynamics 365 Contact Center: Human assist",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576304",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-15T00:07:57+00:00",
-        "summary": "Users whose organization has enabled Copilot Credits can choose which AI model Copilot in SharePoint and OneDrive uses, and set how much reasoning effort it applies, from Light to Max. Auto remains the default and is included with Microsoft 365 Copilot; choosing a specific model uses Copilot Credits for that chat. Admins control which model providers are available in their organization. GA date...",
+        "published": "2026-12-16T00:12:24+00:00",
+        "summary": "Empower contact center representatives with AI-powered assistance during customer conversations. Human assist analyzes the ongoing interaction and uses your configured knowledge, instructions, and tools to provide contextual suggested responses, resolution guidance, and recommended actions directly within the representative experience. Representatives can review and modify suggestions before ac...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "852834544558",
-        "title": "Dynamics 365 Finance: Multi-ledgers",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582258",
+        "fingerprint": "cdd2dcba0071",
+        "title": "Microsoft Copilot (Microsoft 365): Learning Agent personalization updates",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579904",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-15T00:07:57+00:00",
-        "summary": "This feature will enable organizations to maintain up to two active parallel ledgers alongside a legal entity’s primary ledger. Each parallel ledger will provide a separate accounting view, configured with a currency, fiscal calendar, chart of accounts, and accounting convention. In this release, parallel ledgers support multi-ledger cost accounting, enabling separate inventory valuations using...",
+        "published": "2026-12-16T00:11:17+00:00",
+        "summary": "Learning Agent now personalizes learning for each user. Based on the memory across Teams, chats, emails, meeting transcripts, it provides a personalized homepage and learning experience in the agent. GA date: December CY2026 Preview date: November CY2026",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "c817d6529ae4",
-        "title": "Dynamics 365 Finance: Ledger posting rules",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582256",
+        "fingerprint": "878e605805b2",
+        "title": "Power Automate: Built-in Power Automate credential vault",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579908",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-15T00:07:57+00:00",
-        "summary": "Ledger posting rules centralize posting-account configuration in rule sets organized by chart of accounts. Each rule set determines the main accounts used for supported document types. Ledger assignments let you schedule when a rule set takes effect. Migration tools help you reuse eligible posting-profile configurations, while an inquiry page lets you review and inspect the rules. In this previ...",
+        "published": "2026-12-16T00:11:06+00:00",
+        "summary": "Power Automate will introduce a secure, built-in credential store for desktop flows, providing a first-party option for storing and using credentials directly within Power Automate. Makers can securely manage credentials without setting up or maintaining an external credential store, while organizations can continue using existing integrations such as Azure Key Vault and CyberArk. GA date: Marc...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "b119f191d811",
-        "title": "Dynamics 365 Supply Chain Management: Prospect to Cash with Dual-write Async",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581775",
+        "fingerprint": "de44a3d1bbcf",
+        "title": "Power Automate: Remote monitoring and controlling of unattended machine runs",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579909",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-15T00:07:57+00:00",
-        "summary": "Faster, more scalable prospect to cash with dual-write async Sales and operations teams can now run the prospect-to-cash process between Dynamics 365 Sales and Dynamics 365 Supply Chain Management with dual-write async. Quotations, orders and invoices sync in the background, so users no longer wait on the other application and a delay on one side doesn't interrupt work on the other. Customers g...",
+        "published": "2026-12-16T00:10:56+00:00",
+        "summary": "Power Automate will enable users to remotely monitor and control unattended desktop flow runs directly from Power Automate. Users can view the live execution of a desktop flow and remotely interact with the machine when needed, making it easier to troubleshoot issues and manage unattended automations without requiring direct access to the machine. GA date: March CY2027 Preview date: January CY2027",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "01de1fb3c269",
-        "title": "Dynamics 365 Supply Chain Management: Advanced Backorder Management",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581774",
+        "fingerprint": "2a07f12587e1",
+        "title": "Microsoft Dataverse: Support Customer Managed Key (CMK) in Sovereign Clouds",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580463",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-15T00:07:57+00:00",
-        "summary": "**Advanced Backorder Management **makes backorders a fully managed process in Dynamics 365 Supply Chain Management. You decide how unfulfilled sales orders are handled, manage delivery dates as supply changes, and customers are kept informed. **What's new **- Set backorder policies once, and every sales order follows them. Define how unfulfilled quantities are handled with backorder policies - ...",
+        "published": "2026-12-16T00:09:07+00:00",
+        "summary": "Customer-managed key (CMK) for Microsoft Dataverse and Power Platform environments will be supported in sovereign clouds. Admins in these clouds can encrypt environment data with their own key, stored in Azure Key Vault, and keep control of key lifecycle operations, including rotation and revocation. GA date: June CY2027 Preview date: January CY2027",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "9bbd1c31f177",
-        "title": "Power Apps: Use the modern Attachments control in production canvas apps",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580453",
+        "fingerprint": "f5a6a3b5f25f",
+        "title": "Dynamics 365 Customer Insights: Enhanced security controls for Customer Insights - Data administrators",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580467",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-15T00:07:57+00:00",
-        "summary": "The modern Attachments control is planned to reach general availability for canvas apps. Makers can add, download, and remove files through a Fluent attachment experience, use the control in forms or standalone, and save changes with SubmitForm or Power Fx. More info: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/modern-controls/modern-control-attachments GA date: Dece...",
+        "published": "2026-12-16T00:08:57+00:00",
+        "summary": "Customer Insights - Data introduces additional administrative controls that allow super administrators to disable selected product features at the environment level. These controls help organizations tailor the capabilities available to users based on their security policies and organizational requirements. GA date: February CY2027",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "e6ee5633392b",
-        "title": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579900",
+        "fingerprint": "7eb52f97a28b",
+        "title": "Dynamics 365 Customer Insights: Make a copy of a Customer Insights - Data environment",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580469",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-15T00:07:57+00:00",
-        "summary": "Sellers can keep CRM up to date while working in Sales Agent. Using natural-language requests, they can create new CRM records, update existing information, and delete records that are no longer needed, without switching away from the conversation to maintain data in a separate application. This helps sellers capture new information and reflect changes as their customer relationships and deals ...",
+        "published": "2026-12-16T00:05:39+00:00",
+        "summary": "Dynamics 365 Customer Insights - Data introduces application lifecycle management capabilities that enable administrators to copy an existing Customer Insights - Data environment, and edit data sources to keep development, pre-production and production environment configurations aligned while allowing each to use their own appropriate data sources. GA date: January CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "7f5564a63ea6",
+        "title": "Dynamics 365 Customer Insights: Compare configurations across Customer Insights - Data environments",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580471",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-16T00:05:28+00:00",
+        "summary": "Dynamics 365 Customer Insights - Data introduces a configuration comparison report that enables administrators to identify differences between two Customer Insights - Data instances. The report provides a clear view of configuration differences, helping organizations understand and manage consistency across environments. GA date: March CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "d286bbbf50a6",
+        "title": "Planner: Manual task dependencies for unified plans",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581738",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-16T00:03:58+00:00",
+        "summary": "Microsoft Planner is adding manual task dependencies to unified plans, enabling users to define relationships between tasks and understand how work is connected across a plan. Users can create the four standard dependency types: Finish-to-Start, Start-to-Start, Start-to-Finish, and Finish-to-Finish, and visualize dependencies in the Timeline view. In this initial release, task dates do not auto...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "cfbfbe37a315",
+        "title": "Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581894",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-16T00:03:35+00:00",
+        "summary": "Organizations can securely deploy AI agents to access and interact with Dataverse data by using enterprise‑managed Microsoft Entra agent identities. This feature enables Entra agent applications to be provisioned as Dataverse agent application users with dedicated, least‑privileged security roles based on their intended capabilities. This feature ensures agents have only the access required to ...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "d196c5490e7d",
+        "title": "Dynamics 365 Contact Center: Orchestrate conversation distribution with natural language playbooks",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582055",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-16T00:03:16+00:00",
+        "summary": "Conversation orchestration in Dynamics 365 Contact Center keeps every conversation actively managed throughout its lifecycle, from initiation through resolution. Instead of applying fixed rules at different stages of a conversation journey, conversation orchestration monitors each conversation as conditions evolve, like wait time increases, fast-filling queues, or service representatives going ...",
         "category": "upcoming_changes"
       }
     ],
     "official_news": [
       {
-        "fingerprint": "fc3da17cdbbd",
-        "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+        "fingerprint": "172049effb12",
+        "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
         "source": "Microsoft Security Blog",
-        "published": "2026-12-14T18:45:07+00:00",
-        "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .",
+        "published": "2026-12-15T19:15:00+00:00",
+        "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .",
         "category": "official_news"
       },
       {
-        "fingerprint": "25f12c346384",
-        "title": "Plan for Remote Help with Microsoft Intune - Microsoft Intune",
-        "link": "https://learn.microsoft.com/en-us/intune/remote-help/plan",
-        "source": "Microsoft Intune What's New",
-        "published": "2026-12-14T18:35:00+00:00",
-        "summary": "Planning for Remote Help with Microsoft Intune Summarize this article for me In this article In this article, users who provide help are referred to as helpers, and users that receive help are referred to as sharers, as they share their session with the helper. Keep the Remote Help apps up to date: New versions of Windows and macOS bring.",
-        "category": "official_news"
-      },
-      {
-        "fingerprint": "82f6749172d4",
-        "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-        "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+        "fingerprint": "53a09604d110",
+        "title": "Siemens Polarion",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
         "source": "CISA Cyber Advisories",
-        "published": "2026-12-14T12:00:00+00:00",
-        "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational res...",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/<2506.2610, vers:intdot/<2506.2512 (...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "4b48c2641353",
+        "title": "Siemens COMOS",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version. The following versions of Siemens COMOS ar...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "33fb4e91fa15",
+        "title": "Siemens WIBU CodeMeter Runtime",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "af78afe70b22",
+        "title": "Schneider Electric PowerLogic Engineering Suite",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk expos...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "85b64e4a7cef",
+        "title": "Siemens SIMATIC S7 PLCs Web Server",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has rele...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "af9e75765078",
+        "title": "Schneider Electric Google Brotli Decoder",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability c...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "d33f76fbadab",
+        "title": "Siemens SCALANCE LPE9403 and LPE9423",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SCALANCE LPE9403 and LPE9423 are affected: SCALANCE ...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "2a6a6c7d282c",
+        "title": "Siemens debsbom",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versio...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "f130b5974f9b",
+        "title": "Siemens Tecnomatix Plant Simulation",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the la...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "dc307b34197c",
+        "title": "Siemens Building X Access for Android/iOS",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "e964a9b4e6c0",
+        "title": "Siemens SIMATIC S7 PLCs Web Server",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where th...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "2c3273818194",
+        "title": "Siemens SIMATIC S7-1500",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating ...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "a7cb2be00636",
+        "title": "Siemens SICAM FCM Configurator",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "96cdeede3a46",
+        "title": "Mitsubishi Electric GX Works3",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-15T12:00:00+00:00",
+        "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs infor...",
+        "category": "official_news"
+      },
+      {
+        "fingerprint": "af4cc1b0f312",
+        "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+        "source": "BleepingComputer",
+        "published": "2026-12-15T08:47:51+00:00",
+        "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
         "category": "official_news"
       }
     ],
     "community_buzz": [
       {
-        "fingerprint": "6e19dceef476",
-        "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-        "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+        "fingerprint": "4c737e538428",
+        "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+        "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+        "source": "The Hacker News",
+        "published": "2026-12-15T16:22:43+00:00",
+        "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "dcd89c7f04a7",
+        "title": "Trend Micro discloses data breach after NemesIIS attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
         "source": "BleepingComputer",
-        "published": "2026-12-14T19:32:22+00:00",
-        "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+        "published": "2026-12-15T16:00:30+00:00",
+        "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "df1d85d06a4a",
+        "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+        "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+        "source": "The Hacker News",
+        "published": "2026-12-15T08:46:42+00:00",
+        "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
         "category": "community_buzz"
       }
     ]
