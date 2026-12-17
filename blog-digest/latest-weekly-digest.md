@@ -1,46 +1,28 @@
-# Security Digest - December 16, 2026
+# Security Digest - December 17, 2026
 
 Daily security intelligence briefing for infrastructure and endpoint management teams. Consolidated from authoritative research, vendor advisories, and community discussions.
 
-- **Generated (UTC):** 2026-12-16 21:58:48 +00:00
+- **Generated (UTC):** 2026-12-17 18:46:25 +00:00
 - **Lookback window:** 7 days
 
 ## 🚀 Top Research & Advisories
 - *No high-priority security research detected in this window.*
 ## 🛠 Infrastructure & Endpoint Control
-- **[10 Leading Firewall Solutions for Healthcare in 2027: Power Rankings](https://cybersecuritynews.com/firewall-solutions-for-healthcare-2027/)** - *(CybersecurityNews)*
-  Review security controls and policy updates.
+- **[Get a Windows 11 digital license at 90% off with a coupon](https://www.neowin.net/deals/upgrade-your-pc-with-a-lifetime-windows-11-digital-license-on-sale/?utm_source=rss)** - *(Neowin)*
+  Validate workstation security baseline and update compliance.
 
-- **[3D Maps in Excel are being killed off and perpetual Office customers are impacted too](https://www.neowin.net/news/3d-maps-in-excel-are-being-killed-off-and-perpetual-office-customers-are-impacted-too/?utm_source=rss)** - *(Neowin)*
+- **[Microsoft Excel will give you more control over Copilot edits](https://www.neowin.net/news/microsoft-excel-will-give-you-more-control-over-copilot-edits/?utm_source=rss)** - *(Neowin)*
   Review Office update channel health and security baseline compliance.
-
-- **[Classic Outlook is now supported until 2035, button to launch New Outlook coming soon](https://www.neowin.net/news/classic-outlook-is-now-supported-until-2035-button-to-launch-new-outlook-coming-soon/?utm_source=rss)** - *(Neowin)*
-  Review Office update channel health and security baseline compliance.
-
-- **[Firewall Solutions for Enterprises: 10 Leading Options in 2027](https://cybersecuritynews.com/firewall-solutions-for-enterprises-10-leading-options-in-2027/)** - *(CybersecurityNews)*
-  Review security controls and policy updates.
-
-- **[Firewall Solutions for Startups: 10 Leading Options in 2027](https://cybersecuritynews.com/firewall-solutions-for-startups-2027/)** - *(CybersecurityNews)*
-  Review security controls and policy updates.
-
-- **[Here are the best Windows apps of 2026, according to Microsoft](https://www.neowin.net/news/here-are-the-best-windows-apps-of-2026-according-to-microsoft/?utm_source=rss)** - *(Neowin)*
-  Validate workstation security baseline and update compliance.
-
-- **[Microsoft 365 companion apps for Windows 11 are retiring today](https://www.neowin.net/news/microsoft-365-companion-apps-for-windows-11-are-retiring-today/?utm_source=rss)** - *(Neowin)*
-  Validate workstation security baseline and update compliance.
-
-- **[Windows 11 27H2 / Windows 12 makes two crucial system requirements mandatory](https://www.neowin.net/news/windows-11-27h2-windows-12-makes-two-crucial-windows-11-system-requirements-mandatory/?utm_source=rss)** - *(Neowin)*
-  Validate workstation security baseline and update compliance.
 
 ## 🔍 Quick Links (Watch Items)
-- [Coruna and DarkSword iOS Exploit Kits Served From Major Brand Landing Pages via Hijacked Optimizely Script, ADEX Finds](https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/) - *(CybersecurityNews)*
-- [Researchers Bypass Security Guardrails in 20 Major-Brand AI Chatbots Using Simple Prompts](https://cybersecuritynews.com/security-guardrails/) - *(CybersecurityNews)*
-- [Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers](https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/) - *(CybersecurityNews)*
-- [Attackers leverage malware to automate NemesIIS flaw discovery and exploitation](https://www.neowin.net/news/attackers-leverage-malware-to-automate-nemesiis-flaw-discovery-and-exploitation/?utm_source=rss) - *(Neowin)*
-- [CVE-2026-144390](https://nvd.nist.gov/vuln/detail/CVE-2026-144390) - *(NVD)*
-- [CVE-2026-144390](https://www.cve.org/CVERecord?id=CVE-2026-144390) - *(CVE.org)*
-- [CVE-2026-142392](https://www.cve.org/CVERecord?id=CVE-2026-142392) - *(CVE.org)*
-- [CVE-2026-142392](https://nvd.nist.gov/vuln/detail/CVE-2026-142392) - *(NVD)*
-- [CVE-2026-142391](https://www.cve.org/CVERecord?id=CVE-2026-142391) - *(CVE.org)*
-- [CVE-2026-142391](https://nvd.nist.gov/vuln/detail/CVE-2026-142391) - *(NVD)*
+- [Get a Windows 11 digital license at 90% off with a coupon](https://www.neowin.net/deals/upgrade-your-pc-with-a-lifetime-windows-11-digital-license-on-sale/?utm_source=rss) - *(Neowin)*
+- [Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users](https://cybersecuritynews.com/candiru-android-zero-click-exploit/) - *(CybersecurityNews)*
+- [Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords](https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/) - *(CybersecurityNews)*
+- [OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027](https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/) - *(CybersecurityNews)*
+- [AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On](https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/) - *(CybersecurityNews)*
+- [PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities](https://cybersecuritynews.com/php-releases-security-update/) - *(CybersecurityNews)*
+- [CVE-2026-131830](https://nvd.nist.gov/vuln/detail/CVE-2026-131830) - *(NVD)*
+- [CVE-2026-131830](https://www.cve.org/CVERecord?id=CVE-2026-131830) - *(CVE.org)*
+- [CVE-2026-131828](https://nvd.nist.gov/vuln/detail/CVE-2026-131828) - *(NVD)*
+- [CVE-2026-131828](https://www.cve.org/CVERecord?id=CVE-2026-131828) - *(CVE.org)*
 
