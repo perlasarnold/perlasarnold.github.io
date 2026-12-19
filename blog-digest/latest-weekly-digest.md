@@ -1,31 +1,34 @@
-# Security Digest - December 18, 2026
+# Security Digest - December 19, 2026
 
 Daily security intelligence briefing for infrastructure and endpoint management teams. Consolidated from authoritative research, vendor advisories, and community discussions.
 
-- **Generated (UTC):** 2026-12-18 18:32:21 +00:00
+- **Generated (UTC):** 2026-12-19 17:59:29 +00:00
 - **Lookback window:** 7 days
 
 ## 🚀 Top Research & Advisories
 - *No high-priority security research detected in this window.*
 ## 🛠 Infrastructure & Endpoint Control
-- **[Microsoft finally adds multi-mailbox search to new Outlook for Windows](https://www.neowin.net/news/microsoft-finally-adds-multi-mailbox-search-to-new-outlook-for-windows/?utm_source=rss)** - *(Neowin)*
-  Review Office update channel health and security baseline compliance.
+- **[Microsoft confirms Windows 11 27H2 could bring a much needed improvement to drivers](https://www.neowin.net/news/microsoft-confirms-windows-11-27h2-could-bring-a-much-needed-improvement-to-drivers/?utm_source=rss)** - *(Neowin)*
+  Validate workstation security baseline and update compliance.
 
-- **[Microsoft is finally bringing Outlook calendar widgets to the iPhone lock screen](https://www.neowin.net/news/microsoft-is-finally-bringing-outlook-calendar-widgets-to-the-iphone-lock-screen/?utm_source=rss)** - *(Neowin)*
-  Review Office update channel health and security baseline compliance.
+- **[Microsoft Weekly: More Windows update issues and a faster Xbox app](https://www.neowin.net/news/microsoft-weekly-more-windows-update-issues-and-a-faster-xbox-app/?utm_source=rss)** - *(Neowin)*
+  Evaluate update rings and expedite actions if needed. Review Office update channel health and security baseline compliance.
 
-- **[Microsoft quietly fixes major bug that left old Windows PCs fully exposed to every new virus](https://www.neowin.net/news/microsoft-quietly-fixes-major-bug-that-left-old-windows-pcs-fully-exposed-to-every-new-virus/?utm_source=rss)** - *(Neowin)*
-  Review security controls and policy updates.
+- **[Windows 11 is getting another major RAM improvement soon](https://www.neowin.net/news/windows-11-is-getting-another-major-ram-improvement-soon/?utm_source=rss)** - *(Neowin)*
+  Validate workstation security baseline and update compliance.
+
+- **[Windows 11 Update Fails at 99%, Microsoft Says Some PCs May Need a Windows Reinstall](https://cybersecuritynews.com/windows-11-update-fails/)** - *(CybersecurityNews)*
+  Validate workstation security baseline and update compliance.
 
 ## 🔍 Quick Links (Watch Items)
-- [CVE-2026-150306](https://www.cve.org/CVERecord?id=CVE-2026-150306) - *(CVE.org)*
-- [CVE-2026-150306](https://nvd.nist.gov/vuln/detail/CVE-2026-150306) - *(NVD)*
-- [CVE-2026-150305](https://nvd.nist.gov/vuln/detail/CVE-2026-150305) - *(NVD)*
-- [CVE-2026-150305](https://www.cve.org/CVERecord?id=CVE-2026-150305) - *(CVE.org)*
-- [CVE-2026-150304](https://nvd.nist.gov/vuln/detail/CVE-2026-150304) - *(NVD)*
-- [CVE-2026-150304](https://www.cve.org/CVERecord?id=CVE-2026-150304) - *(CVE.org)*
-- [CVE-2026-150303](https://nvd.nist.gov/vuln/detail/CVE-2026-150303) - *(NVD)*
-- [CVE-2026-150303](https://www.cve.org/CVERecord?id=CVE-2026-150303) - *(CVE.org)*
-- [CVE-2026-150302](https://nvd.nist.gov/vuln/detail/CVE-2026-150302) - *(NVD)*
-- [CVE-2026-150302](https://www.cve.org/CVERecord?id=CVE-2026-150302) - *(CVE.org)*
+- [Microsoft’s Own Security Scan Triggered Major Azure Outage Across Multiple Regions](https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/) - *(CybersecurityNews)*
+- [Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People](https://cybersecuritynews.com/deloitte-payroll-data-breach/) - *(CybersecurityNews)*
+- [Top 10 Best Data Security Posture Management (DSPM) Tools in 2027](https://cybersecuritynews.com/best-dspm-tools/) - *(CybersecurityNews)*
+- [CVE-2026-150712](https://nvd.nist.gov/vuln/detail/CVE-2026-150712) - *(NVD)*
+- [CVE-2026-150712](https://www.cve.org/CVERecord?id=CVE-2026-150712) - *(CVE.org)*
+- [CVE-2026-150711](https://www.cve.org/CVERecord?id=CVE-2026-150711) - *(CVE.org)*
+- [CVE-2026-150711](https://nvd.nist.gov/vuln/detail/CVE-2026-150711) - *(NVD)*
+- [CVE-2026-150707](https://nvd.nist.gov/vuln/detail/CVE-2026-150707) - *(NVD)*
+- [CVE-2026-150707](https://www.cve.org/CVERecord?id=CVE-2026-150707) - *(CVE.org)*
+- [CVE-2026-150706](https://www.cve.org/CVERecord?id=CVE-2026-150706) - *(CVE.org)*
 
