@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-18T16:35:42.392847+00:00",
-  "date": "2026-12-18",
+  "generated_utc": "2026-12-21T20:02:19.263781+00:00",
+  "date": "2026-12-21",
   "lookback_hours": 25,
   "source_status": [
     {
@@ -36,17 +36,17 @@
     {
       "name": "BleepingComputer",
       "status": "OK",
-      "count": 3
+      "count": 0
     },
     {
       "name": "Neowin",
       "status": "OK",
-      "count": 1
+      "count": 2
     },
     {
       "name": "The Hacker News",
       "status": "OK",
-      "count": 6
+      "count": 2
     },
     {
       "name": "Krebs on Security",
@@ -98,106 +98,53 @@
   "items": {
     "high_alert": [
       {
-        "fingerprint": "1545e36739be",
-        "title": "Microsoft quietly fixes major bug that left old Windows PCs fully exposed to every new virus",
-        "link": "https://www.neowin.net/news/microsoft-quietly-fixes-major-bug-that-left-old-windows-pcs-fully-exposed-to-every-new-virus/?utm_source=rss",
+        "fingerprint": "899cc4ff0414",
+        "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+        "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+        "source": "The Hacker News",
+        "published": "2026-12-21T15:10:41+00:00",
+        "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "34961826ac6c",
+        "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+        "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+        "source": "The Hacker News",
+        "published": "2026-12-21T11:30:25+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "6d6518aa445d",
+        "title": "Hackers spread malware through fake GitHub troubleshooting advice",
+        "link": "https://www.neowin.net/news/hackers-spread-malware-through-fake-github-troubleshooting-advice/?utm_source=rss",
         "source": "Neowin",
-        "published": "2026-12-18T12:50:01+00:00",
-        "summary": "Microsoft silently fixes a major Windows Defender bug that left older PCs vulnerable to emerging malware. Read more...",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "9b698c066035",
-        "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "published": "2026-12-18T11:24:48+00:00",
-        "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "f635ea389a72",
-        "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-        "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-        "source": "The Hacker News",
-        "published": "2026-12-18T08:56:08+00:00",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "a66e53c7d7cd",
-        "title": "1Password links November security breach to fake job interview",
-        "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-        "source": "BleepingComputer",
-        "published": "2026-12-18T08:13:51+00:00",
-        "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "4eedb1f02941",
-        "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-        "source": "The Hacker News",
-        "published": "2026-12-18T06:00:54+00:00",
-        "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "780778cd20f9",
-        "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-        "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-        "source": "The Hacker News",
-        "published": "2026-12-18T05:21:43+00:00",
-        "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "5e96b7a62c34",
-        "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-        "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-        "source": "The Hacker News",
-        "published": "2026-12-18T05:21:26+00:00",
-        "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "2e0c33bde477",
-        "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-        "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-        "source": "The Hacker News",
-        "published": "2026-12-18T05:18:19+00:00",
-        "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "eb3639abd99c",
-        "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-        "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-        "source": "The Hacker News",
-        "published": "2026-12-17T19:48:21+00:00",
-        "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "35d95b6af4bc",
-        "title": "Germany sends Android device alerts to Keenadu malware victims",
-        "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-        "source": "BleepingComputer",
-        "published": "2026-12-17T17:32:37+00:00",
-        "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+        "published": "2026-12-21T01:26:01+00:00",
+        "summary": "Cybercriminals have been found peddling fake fixes to bug reports on GitHub to spread malicious software. Here's how it works and how you can protect yourself. Read more...",
         "category": "high_alert"
       }
     ],
-    "bad_updates": [],
+    "bad_updates": [
+      {
+        "fingerprint": "b6f96cea579e",
+        "title": "How GPT-6.3 Astra used years of Windows updates for successful BitLocker recovery",
+        "link": "https://www.neowin.net/news/how-gpt-63-astra-used-years-of-windows-updates-for-successful-bitlocker-recovery/?utm_source=rss",
+        "source": "Neowin",
+        "published": "2026-12-20T21:14:01+00:00",
+        "summary": "Read how OpenAI's GPT-6.3 Astra connected the dots across years of Windows updates to achieve a breakthrough in BitLocker recovery. Read more...",
+        "category": "bad_updates"
+      }
+    ],
     "upcoming_changes": [],
     "official_news": [
       {
-        "fingerprint": "30a9146cd700",
-        "title": "How Project Hyenas found a missing reference in ksmbd",
-        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+        "fingerprint": "cbbaaa13b00c",
+        "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
         "source": "Microsoft Security Blog",
-        "published": "2026-12-17T21:07:16+00:00",
-        "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
+        "published": "2026-12-21T16:48:41+00:00",
+        "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft Security Blog .",
         "category": "official_news"
       }
     ],
