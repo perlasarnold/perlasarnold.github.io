@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-21T20:02:19.263781+00:00",
-  "date": "2026-12-21",
+  "generated_utc": "2026-12-22T17:49:42.658317+00:00",
+  "date": "2026-12-22",
   "lookback_hours": 25,
   "source_status": [
     {
@@ -11,12 +11,12 @@
     {
       "name": "Microsoft 365 Roadmap",
       "status": "OK",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Microsoft Intune What's New",
       "status": "OK",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Windows IT Pro Blog",
@@ -36,17 +36,17 @@
     {
       "name": "BleepingComputer",
       "status": "OK",
-      "count": 0
+      "count": 3
     },
     {
       "name": "Neowin",
       "status": "OK",
-      "count": 2
+      "count": 1
     },
     {
       "name": "The Hacker News",
       "status": "OK",
-      "count": 2
+      "count": 5
     },
     {
       "name": "Krebs on Security",
@@ -98,56 +98,120 @@
   "items": {
     "high_alert": [
       {
-        "fingerprint": "899cc4ff0414",
-        "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-        "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-        "source": "The Hacker News",
-        "published": "2026-12-21T15:10:41+00:00",
-        "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+        "fingerprint": "e00e491d11c4",
+        "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+        "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+        "source": "BleepingComputer",
+        "published": "2026-12-22T16:32:08+00:00",
+        "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
         "category": "high_alert"
       },
       {
-        "fingerprint": "34961826ac6c",
-        "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-        "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-        "source": "The Hacker News",
-        "published": "2026-12-21T11:30:25+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+        "fingerprint": "0c90d95082f6",
+        "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "published": "2026-12-22T10:05:05+00:00",
+        "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
         "category": "high_alert"
       },
       {
-        "fingerprint": "6d6518aa445d",
-        "title": "Hackers spread malware through fake GitHub troubleshooting advice",
-        "link": "https://www.neowin.net/news/hackers-spread-malware-through-fake-github-troubleshooting-advice/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-12-21T01:26:01+00:00",
-        "summary": "Cybercriminals have been found peddling fake fixes to bug reports on GitHub to spread malicious software. Here's how it works and how you can protect yourself. Read more...",
+        "fingerprint": "5a09a6b7acbd",
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "source": "The Hacker News",
+        "published": "2026-12-22T02:39:40+00:00",
+        "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
         "category": "high_alert"
       }
     ],
-    "bad_updates": [
+    "bad_updates": [],
+    "upcoming_changes": [
       {
-        "fingerprint": "b6f96cea579e",
-        "title": "How GPT-6.3 Astra used years of Windows updates for successful BitLocker recovery",
-        "link": "https://www.neowin.net/news/how-gpt-63-astra-used-years-of-windows-updates-for-successful-bitlocker-recovery/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-12-20T21:14:01+00:00",
-        "summary": "Read how OpenAI's GPT-6.3 Astra connected the dots across years of Windows updates to achieve a breakthrough in BitLocker recovery. Read more...",
-        "category": "bad_updates"
+        "fingerprint": "da46256c0c2a",
+        "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-22T00:03:26+00:00",
+        "summary": "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data. GA date: January CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "71363aab014e",
+        "title": "In development - Microsoft Intune",
+        "link": "https://learn.microsoft.com/en-us/intune/whats-new/in-development",
+        "source": "Microsoft Intune What's New",
+        "published": "2026-12-21T23:35:00+00:00",
+        "summary": "Documentation index: https://learn.microsoft.com/llms.txt In development for Microsoft Intune Summarize this article for me In this article To help in your readiness and planning, this ... For more information, see: Wi-Fi profile settings for Apple devices Add and use Wi-Fi settings on your devices in Microsoft Intune Applies to: macOS 15 and.",
+        "category": "upcoming_changes"
       }
     ],
-    "upcoming_changes": [],
     "official_news": [
       {
-        "fingerprint": "cbbaaa13b00c",
-        "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
-        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+        "fingerprint": "aa058d0014a9",
+        "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
         "source": "Microsoft Security Blog",
-        "published": "2026-12-21T16:48:41+00:00",
-        "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft Security Blog .",
+        "published": "2026-12-22T02:00:00+00:00",
+        "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .",
         "category": "official_news"
       }
     ],
-    "community_buzz": []
+    "community_buzz": [
+      {
+        "fingerprint": "82309be2eb23",
+        "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+        "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+        "source": "BleepingComputer",
+        "published": "2026-12-22T15:36:47+00:00",
+        "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "0b2e703bdf54",
+        "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+        "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+        "source": "The Hacker News",
+        "published": "2026-12-22T14:53:38+00:00",
+        "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "82b00a890236",
+        "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+        "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+        "source": "The Hacker News",
+        "published": "2026-12-22T12:01:04+00:00",
+        "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "86072f98d7db",
+        "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+        "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+        "source": "The Hacker News",
+        "published": "2026-12-22T12:00:00+00:00",
+        "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "97f0c8501e62",
+        "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+        "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+        "source": "The Hacker News",
+        "published": "2026-12-22T02:28:11+00:00",
+        "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "c4594a616905",
+        "title": "More than 2 million files exposed in database potentially linked to multiple dating services",
+        "link": "https://www.neowin.net/news/more-than-2-million-files-exposed-in-database-potentially-linked-to-multiple-dating-services/?utm_source=rss",
+        "source": "Neowin",
+        "published": "2026-12-22T02:00:01+00:00",
+        "summary": "A cybersecurity researcher has discovered an exposed database containing over 2 million images and videos believed to be associated with SugarBabies.co and other dating platforms. Read more...",
+        "category": "community_buzz"
+      }
+    ]
   }
 }
