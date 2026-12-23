@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-22T17:49:42.658317+00:00",
-  "date": "2026-12-22",
+  "generated_utc": "2026-12-23T17:42:56.235129+00:00",
+  "date": "2026-12-23",
   "lookback_hours": 25,
   "source_status": [
     {
@@ -11,12 +11,12 @@
     {
       "name": "Microsoft 365 Roadmap",
       "status": "OK",
-      "count": 1
+      "count": 6
     },
     {
       "name": "Microsoft Intune What's New",
       "status": "OK",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Windows IT Pro Blog",
@@ -98,118 +98,153 @@
   "items": {
     "high_alert": [
       {
-        "fingerprint": "e00e491d11c4",
-        "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-        "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-        "source": "BleepingComputer",
-        "published": "2026-12-22T16:32:08+00:00",
-        "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "0c90d95082f6",
-        "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "published": "2026-12-22T10:05:05+00:00",
-        "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "5a09a6b7acbd",
-        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-        "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "fingerprint": "ecf8fc844f28",
+        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+        "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
         "source": "The Hacker News",
-        "published": "2026-12-22T02:39:40+00:00",
-        "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+        "published": "2026-12-23T16:50:51+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "3b46201cf9a3",
+        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+        "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+        "source": "The Hacker News",
+        "published": "2026-12-23T16:09:00+00:00",
+        "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "ffec4ecfb6ee",
+        "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+        "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+        "source": "The Hacker News",
+        "published": "2026-12-23T15:29:06+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "19459a9731e6",
+        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "published": "2026-12-23T09:34:17+00:00",
+        "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "7ca7bba72270",
+        "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+        "source": "Microsoft Security Blog",
+        "published": "2026-12-23T02:43:08+00:00",
+        "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
         "category": "high_alert"
       }
     ],
     "bad_updates": [],
     "upcoming_changes": [
       {
-        "fingerprint": "da46256c0c2a",
-        "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
+        "fingerprint": "ca7d3d2011e4",
+        "title": "SharePoint: AI-powered workflows",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-22T00:03:26+00:00",
-        "summary": "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data. GA date: January CY2027",
+        "published": "2026-12-23T00:15:15+00:00",
+        "summary": "Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes. AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules. For example, when a new document is uploaded to a SharePoint library, a workflow can review it against business requirements, ident...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "71363aab014e",
-        "title": "In development - Microsoft Intune",
-        "link": "https://learn.microsoft.com/en-us/intune/whats-new/in-development",
-        "source": "Microsoft Intune What's New",
-        "published": "2026-12-21T23:35:00+00:00",
-        "summary": "Documentation index: https://learn.microsoft.com/llms.txt In development for Microsoft Intune Summarize this article for me In this article To help in your readiness and planning, this ... For more information, see: Wi-Fi profile settings for Apple devices Add and use Wi-Fi settings on your devices in Microsoft Intune Applies to: macOS 15 and.",
+        "fingerprint": "29b244f9f91d",
+        "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-23T00:15:15+00:00",
+        "summary": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts that contain supported sensitive information types Restricting sensitive prompts from being sent t...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "904e43bb3d98",
+        "title": "Microsoft Edge: User education for clearing browsing data on exit with policy control",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583416",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-23T00:15:15+00:00",
+        "summary": "Microsoft Edge shows a warning when the browser closes, a notice in the password save and update bubble, and a banner on the Passwords settings page when an organization requires clear browsing data on exit. Administrators can turn these messages on or off with the new ClearBrowsingDataOnExitEducationEnabled policy. This policy does not change what ClearBrowsingDataOnExit deletes. GA date: Janu...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "c0ea2516ebf1",
+        "title": "Microsoft Purview: Data Loss Prevention-Data Security for non-Microsoft connected apps",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=575286",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-23T00:13:34+00:00",
+        "summary": "Microsoft Purview Data Loss Prevention and Auto-labeling capabilities extend to non-Microsoft connected app ie Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, Cisco Webex. The conditions and applications supported for each of these applications vary. GA date: March CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "c7a5d740dcb0",
+        "title": "Microsoft Teams: My Teams chat files is now a special folder in OneDrive",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582563",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-23T00:11:16+00:00",
+        "summary": "Files shared by users in Teams chats are stored in the Microsoft Teams chat files folder under My Files in OneDrive. This is now a special folder in OneDrive, which means users can rename the folder as they want. GA date: February CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "d2faeaae0d14",
+        "title": "Planner: Undo and redo in unified plans",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583108",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-23T00:10:49+00:00",
+        "summary": "You can now undo and redo changes in unified plans in Microsoft Planner. If you make an edit by mistake, such as changing a task's details, moving a task, or deleting something, you can quickly reverse it with undo. If you change your mind, use redo to apply the change again. This makes it easier to correct mistakes and update your plan with confidence. GA date: January CY2027",
         "category": "upcoming_changes"
       }
     ],
-    "official_news": [
-      {
-        "fingerprint": "aa058d0014a9",
-        "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
-        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
-        "source": "Microsoft Security Blog",
-        "published": "2026-12-22T02:00:00+00:00",
-        "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .",
-        "category": "official_news"
-      }
-    ],
+    "official_news": [],
     "community_buzz": [
       {
-        "fingerprint": "82309be2eb23",
-        "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-        "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+        "fingerprint": "152278244cb4",
+        "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
         "source": "BleepingComputer",
-        "published": "2026-12-22T15:36:47+00:00",
-        "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+        "published": "2026-12-23T15:00:10+00:00",
+        "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "0b2e703bdf54",
-        "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-        "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+        "fingerprint": "60928c9983b4",
+        "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+        "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
         "source": "The Hacker News",
-        "published": "2026-12-22T14:53:38+00:00",
-        "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+        "published": "2026-12-23T11:41:17+00:00",
+        "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "82b00a890236",
-        "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-        "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-        "source": "The Hacker News",
-        "published": "2026-12-22T12:01:04+00:00",
-        "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "86072f98d7db",
-        "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-        "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-        "source": "The Hacker News",
-        "published": "2026-12-22T12:00:00+00:00",
-        "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "97f0c8501e62",
-        "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-        "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-        "source": "The Hacker News",
-        "published": "2026-12-22T02:28:11+00:00",
-        "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "c4594a616905",
-        "title": "More than 2 million files exposed in database potentially linked to multiple dating services",
-        "link": "https://www.neowin.net/news/more-than-2-million-files-exposed-in-database-potentially-linked-to-multiple-dating-services/?utm_source=rss",
+        "fingerprint": "655be2cded9c",
+        "title": "Ivanti takes ITSM cloud platform offline after AI-powered cybersecurity incident",
+        "link": "https://www.neowin.net/news/ivanti-takes-itsm-cloud-platform-offline-after-ai-powered-cybersecurity-incident/?utm_source=rss",
         "source": "Neowin",
-        "published": "2026-12-22T02:00:01+00:00",
-        "summary": "A cybersecurity researcher has discovered an exposed database containing over 2 million images and videos believed to be associated with SugarBabies.co and other dating platforms. Read more...",
+        "published": "2026-12-23T10:58:01+00:00",
+        "summary": "Ivanti has pulled the plug on its cloud platform as an AI-powered cyberattack raises serious concerns over stolen credentials and exposed enterprise systems. Read more...",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "e877f576124d",
+        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+        "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+        "source": "BleepingComputer",
+        "published": "2026-12-22T22:32:06+00:00",
+        "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "e6e4f7197899",
+        "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+        "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+        "source": "The Hacker News",
+        "published": "2026-12-22T17:31:20+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
         "category": "community_buzz"
       }
     ]
