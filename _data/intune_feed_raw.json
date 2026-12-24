@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-23T17:42:56.235129+00:00",
-  "date": "2026-12-23",
+  "generated_utc": "2026-12-24T17:31:07.015621+00:00",
+  "date": "2026-12-24",
   "lookback_hours": 25,
   "source_status": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "Microsoft 365 Roadmap",
       "status": "OK",
-      "count": 6
+      "count": 2
     },
     {
       "name": "Microsoft Intune What's New",
@@ -36,7 +36,7 @@
     {
       "name": "BleepingComputer",
       "status": "OK",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Neowin",
@@ -46,7 +46,7 @@
     {
       "name": "The Hacker News",
       "status": "OK",
-      "count": 5
+      "count": 4
     },
     {
       "name": "Krebs on Security",
@@ -98,6 +98,33 @@
   "items": {
     "high_alert": [
       {
+        "fingerprint": "414a48a43e32",
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "source": "BleepingComputer",
+        "published": "2026-12-24T13:02:50+00:00",
+        "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "c00c8e5148b5",
+        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "source": "The Hacker News",
+        "published": "2026-12-24T09:24:16+00:00",
+        "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "5c41d8648f6b",
+        "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+        "source": "The Hacker News",
+        "published": "2026-12-24T05:48:28+00:00",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+        "category": "high_alert"
+      },
+      {
         "fingerprint": "ecf8fc844f28",
         "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
         "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
@@ -105,146 +132,66 @@
         "published": "2026-12-23T16:50:51+00:00",
         "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
         "category": "high_alert"
-      },
-      {
-        "fingerprint": "3b46201cf9a3",
-        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-        "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-        "source": "The Hacker News",
-        "published": "2026-12-23T16:09:00+00:00",
-        "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "ffec4ecfb6ee",
-        "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-        "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-        "source": "The Hacker News",
-        "published": "2026-12-23T15:29:06+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "19459a9731e6",
-        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "published": "2026-12-23T09:34:17+00:00",
-        "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "7ca7bba72270",
-        "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-        "source": "Microsoft Security Blog",
-        "published": "2026-12-23T02:43:08+00:00",
-        "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
-        "category": "high_alert"
       }
     ],
     "bad_updates": [],
     "upcoming_changes": [
       {
-        "fingerprint": "ca7d3d2011e4",
-        "title": "SharePoint: AI-powered workflows",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-23T00:15:15+00:00",
-        "summary": "Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes. AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules. For example, when a new document is uploaded to a SharePoint library, a workflow can review it against business requirements, ident...",
+        "fingerprint": "63db6572d8e8",
+        "title": "Microsoft confirms unpatched SMB flaw impacting Windows 11 and Server, fix in development",
+        "link": "https://www.neowin.net/news/microsoft-confirms-unpatched-smb-flaw-impacting-windows-11-and-server-fix-in-development/?utm_source=rss",
+        "source": "Neowin",
+        "published": "2026-12-24T10:40:01+00:00",
+        "summary": "A dangerous Windows flaw could hand hackers the keys to your enterprise files, and with the holiday season kicking off, Microsoft doesn't have a proper patch yet. Read more...",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "29b244f9f91d",
-        "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
+        "fingerprint": "ffd4962db1ee",
+        "title": "Microsoft Edge: Modernized network error pages",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583239",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-23T00:15:15+00:00",
-        "summary": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts that contain supported sensitive information types Restricting sensitive prompts from being sent t...",
+        "published": "2026-12-24T00:00:52+00:00",
+        "summary": "Microsoft Edge is modernizing its built-in network error pages with updated visual styling and accessibility improvements using the latest Edge UI design system. Existing error page functionality, offline behavior, and enterprise policies remain unchanged. GA date: February CY2027",
         "category": "upcoming_changes"
       },
       {
-        "fingerprint": "904e43bb3d98",
-        "title": "Microsoft Edge: User education for clearing browsing data on exit with policy control",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583416",
+        "fingerprint": "403057697bfb",
+        "title": "Power Automate: Auto-recovery of desktop flows",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580473",
         "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-23T00:15:15+00:00",
-        "summary": "Microsoft Edge shows a warning when the browser closes, a notice in the password save and update bubble, and a banner on the Passwords settings page when an organization requires clear browsing data on exit. Administrators can turn these messages on or off with the new ClearBrowsingDataOnExitEducationEnabled policy. This policy does not change what ClearBrowsingDataOnExit deletes. GA date: Janu...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "c0ea2516ebf1",
-        "title": "Microsoft Purview: Data Loss Prevention-Data Security for non-Microsoft connected apps",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=575286",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-23T00:13:34+00:00",
-        "summary": "Microsoft Purview Data Loss Prevention and Auto-labeling capabilities extend to non-Microsoft connected app ie Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, Cisco Webex. The conditions and applications supported for each of these applications vary. GA date: March CY2027",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "c7a5d740dcb0",
-        "title": "Microsoft Teams: My Teams chat files is now a special folder in OneDrive",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582563",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-23T00:11:16+00:00",
-        "summary": "Files shared by users in Teams chats are stored in the Microsoft Teams chat files folder under My Files in OneDrive. This is now a special folder in OneDrive, which means users can rename the folder as they want. GA date: February CY2027",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "d2faeaae0d14",
-        "title": "Planner: Undo and redo in unified plans",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583108",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-23T00:10:49+00:00",
-        "summary": "You can now undo and redo changes in unified plans in Microsoft Planner. If you make an edit by mistake, such as changing a task's details, moving a task, or deleting something, you can quickly reverse it with undo. If you change your mind, use redo to apply the change again. This makes it easier to correct mistakes and update your plan with confidence. GA date: January CY2027",
+        "published": "2026-12-23T23:59:08+00:00",
+        "summary": "Power Automate will automatically recover desktop flows after unexpected failures, helping preserve work in progress and minimize the loss of unsaved changes. Makers can quickly resume their work without having to recreate changes made before the failure. GA date: March CY2027",
         "category": "upcoming_changes"
       }
     ],
-    "official_news": [],
+    "official_news": [
+      {
+        "fingerprint": "ff0653974b8d",
+        "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+        "source": "Microsoft Security Blog",
+        "published": "2026-12-23T22:22:29+00:00",
+        "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft Security Blog .",
+        "category": "official_news"
+      }
+    ],
     "community_buzz": [
       {
-        "fingerprint": "152278244cb4",
-        "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-        "source": "BleepingComputer",
-        "published": "2026-12-23T15:00:10+00:00",
-        "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "60928c9983b4",
-        "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-        "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+        "fingerprint": "81d75f1265b7",
+        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+        "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
         "source": "The Hacker News",
-        "published": "2026-12-23T11:41:17+00:00",
-        "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+        "published": "2026-12-24T09:24:19+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "655be2cded9c",
-        "title": "Ivanti takes ITSM cloud platform offline after AI-powered cybersecurity incident",
-        "link": "https://www.neowin.net/news/ivanti-takes-itsm-cloud-platform-offline-after-ai-powered-cybersecurity-incident/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-12-23T10:58:01+00:00",
-        "summary": "Ivanti has pulled the plug on its cloud platform as an AI-powered cyberattack raises serious concerns over stolen credentials and exposed enterprise systems. Read more...",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "e877f576124d",
-        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-        "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+        "fingerprint": "f974f131eb09",
+        "title": "Australian agencies pause online services over holidays to thwart hackers",
+        "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
         "source": "BleepingComputer",
-        "published": "2026-12-22T22:32:06+00:00",
-        "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-        "category": "community_buzz"
-      },
-      {
-        "fingerprint": "e6e4f7197899",
-        "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-        "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-        "source": "The Hacker News",
-        "published": "2026-12-22T17:31:20+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+        "published": "2026-12-23T20:19:22+00:00",
+        "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
         "category": "community_buzz"
       }
     ]
