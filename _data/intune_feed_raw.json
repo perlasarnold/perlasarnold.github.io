@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-24T17:31:07.015621+00:00",
-  "date": "2026-12-24",
+  "generated_utc": "2026-12-25T17:28:45.688623+00:00",
+  "date": "2026-12-25",
   "lookback_hours": 25,
   "source_status": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "Microsoft 365 Roadmap",
       "status": "OK",
-      "count": 2
+      "count": 0
     },
     {
       "name": "Microsoft Intune What's New",
@@ -26,7 +26,7 @@
     {
       "name": "Microsoft Security Blog",
       "status": "OK",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Microsoft Entra Blog",
@@ -36,12 +36,12 @@
     {
       "name": "BleepingComputer",
       "status": "OK",
-      "count": 2
+      "count": 0
     },
     {
       "name": "Neowin",
       "status": "OK",
-      "count": 1
+      "count": 0
     },
     {
       "name": "The Hacker News",
@@ -98,100 +98,44 @@
   "items": {
     "high_alert": [
       {
-        "fingerprint": "414a48a43e32",
-        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-        "source": "BleepingComputer",
-        "published": "2026-12-24T13:02:50+00:00",
-        "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+        "fingerprint": "2d6b441214a8",
+        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+        "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "source": "The Hacker News",
+        "published": "2026-12-25T15:53:47+00:00",
+        "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
         "category": "high_alert"
       },
       {
-        "fingerprint": "c00c8e5148b5",
-        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-        "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "fingerprint": "e5886b0174f6",
+        "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+        "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
         "source": "The Hacker News",
-        "published": "2026-12-24T09:24:16+00:00",
-        "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "5c41d8648f6b",
-        "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-        "source": "The Hacker News",
-        "published": "2026-12-24T05:48:28+00:00",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "ecf8fc844f28",
-        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-        "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-        "source": "The Hacker News",
-        "published": "2026-12-23T16:50:51+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+        "published": "2026-12-25T06:53:34+00:00",
+        "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
         "category": "high_alert"
       }
     ],
     "bad_updates": [],
-    "upcoming_changes": [
-      {
-        "fingerprint": "63db6572d8e8",
-        "title": "Microsoft confirms unpatched SMB flaw impacting Windows 11 and Server, fix in development",
-        "link": "https://www.neowin.net/news/microsoft-confirms-unpatched-smb-flaw-impacting-windows-11-and-server-fix-in-development/?utm_source=rss",
-        "source": "Neowin",
-        "published": "2026-12-24T10:40:01+00:00",
-        "summary": "A dangerous Windows flaw could hand hackers the keys to your enterprise files, and with the holiday season kicking off, Microsoft doesn't have a proper patch yet. Read more...",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "ffd4962db1ee",
-        "title": "Microsoft Edge: Modernized network error pages",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583239",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-24T00:00:52+00:00",
-        "summary": "Microsoft Edge is modernizing its built-in network error pages with updated visual styling and accessibility improvements using the latest Edge UI design system. Existing error page functionality, offline behavior, and enterprise policies remain unchanged. GA date: February CY2027",
-        "category": "upcoming_changes"
-      },
-      {
-        "fingerprint": "403057697bfb",
-        "title": "Power Automate: Auto-recovery of desktop flows",
-        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580473",
-        "source": "Microsoft 365 Roadmap",
-        "published": "2026-12-23T23:59:08+00:00",
-        "summary": "Power Automate will automatically recover desktop flows after unexpected failures, helping preserve work in progress and minimize the loss of unsaved changes. Makers can quickly resume their work without having to recreate changes made before the failure. GA date: March CY2027",
-        "category": "upcoming_changes"
-      }
-    ],
-    "official_news": [
-      {
-        "fingerprint": "ff0653974b8d",
-        "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-        "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-        "source": "Microsoft Security Blog",
-        "published": "2026-12-23T22:22:29+00:00",
-        "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft Security Blog .",
-        "category": "official_news"
-      }
-    ],
+    "upcoming_changes": [],
+    "official_news": [],
     "community_buzz": [
       {
-        "fingerprint": "81d75f1265b7",
-        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-        "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "fingerprint": "49a25bb78574",
+        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+        "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
         "source": "The Hacker News",
-        "published": "2026-12-24T09:24:19+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+        "published": "2026-12-25T10:01:01+00:00",
+        "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "f974f131eb09",
-        "title": "Australian agencies pause online services over holidays to thwart hackers",
-        "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-        "source": "BleepingComputer",
-        "published": "2026-12-23T20:19:22+00:00",
-        "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+        "fingerprint": "4446cc2ea4ce",
+        "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+        "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "source": "The Hacker News",
+        "published": "2026-12-25T05:46:28+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
         "category": "community_buzz"
       }
     ]
