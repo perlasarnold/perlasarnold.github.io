@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-12-25T17:28:45.688623+00:00",
-  "date": "2026-12-25",
+  "generated_utc": "2026-12-28T21:19:47.475255+00:00",
+  "date": "2026-12-28",
   "lookback_hours": 25,
   "source_status": [
     {
       "name": "CISA Cyber Advisories",
       "status": "OK",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Microsoft 365 Roadmap",
@@ -36,7 +36,7 @@
     {
       "name": "BleepingComputer",
       "status": "OK",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Neowin",
@@ -46,7 +46,7 @@
     {
       "name": "The Hacker News",
       "status": "OK",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Krebs on Security",
@@ -98,21 +98,48 @@
   "items": {
     "high_alert": [
       {
-        "fingerprint": "2d6b441214a8",
-        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-        "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-        "source": "The Hacker News",
-        "published": "2026-12-25T15:53:47+00:00",
-        "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+        "fingerprint": "7a03928d630e",
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+        "source": "BleepingComputer",
+        "published": "2026-12-28T19:59:35+00:00",
+        "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
         "category": "high_alert"
       },
       {
-        "fingerprint": "e5886b0174f6",
-        "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-        "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+        "fingerprint": "6f14fa64aa7d",
+        "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+        "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
         "source": "The Hacker News",
-        "published": "2026-12-25T06:53:34+00:00",
-        "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+        "published": "2026-12-28T17:00:39+00:00",
+        "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "11d78e6c4f31",
+        "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+        "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+        "source": "The Hacker News",
+        "published": "2026-12-28T16:04:50+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "2819854a96c9",
+        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "source": "CISA Cyber Advisories",
+        "published": "2026-12-28T12:00:00+00:00",
+        "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentica...",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "cddd304c3aba",
+        "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+        "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+        "source": "The Hacker News",
+        "published": "2026-12-28T03:04:29+00:00",
+        "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
         "category": "high_alert"
       }
     ],
@@ -121,21 +148,21 @@
     "official_news": [],
     "community_buzz": [
       {
-        "fingerprint": "49a25bb78574",
-        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-        "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+        "fingerprint": "eb0bac6ce16d",
+        "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+        "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
         "source": "The Hacker News",
-        "published": "2026-12-25T10:01:01+00:00",
-        "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+        "published": "2026-12-28T16:27:40+00:00",
+        "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "4446cc2ea4ce",
-        "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-        "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "fingerprint": "44d4198409f9",
+        "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+        "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
         "source": "The Hacker News",
-        "published": "2026-12-25T05:46:28+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+        "published": "2026-12-28T03:49:24+00:00",
+        "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
         "category": "community_buzz"
       }
     ]
