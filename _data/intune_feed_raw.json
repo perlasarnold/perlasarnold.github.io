@@ -1,17 +1,17 @@
 {
-  "generated_utc": "2026-12-28T21:19:47.475255+00:00",
-  "date": "2026-12-28",
+  "generated_utc": "2026-12-29T18:29:30.716638+00:00",
+  "date": "2026-12-29",
   "lookback_hours": 25,
   "source_status": [
     {
       "name": "CISA Cyber Advisories",
       "status": "OK",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Microsoft 365 Roadmap",
       "status": "OK",
-      "count": 0
+      "count": 13
     },
     {
       "name": "Microsoft Intune What's New",
@@ -36,12 +36,13 @@
     {
       "name": "BleepingComputer",
       "status": "OK",
-      "count": 1
+      "count": 6
     },
     {
       "name": "Neowin",
-      "status": "OK",
-      "count": 0
+      "status": "Error",
+      "count": 0,
+      "message": "403 Client Error: Forbidden for url: https://www.neowin.net/news/rss/"
     },
     {
       "name": "The Hacker News",
@@ -98,6 +99,51 @@
   "items": {
     "high_alert": [
       {
+        "fingerprint": "5dc219619cc4",
+        "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+        "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+        "source": "The Hacker News",
+        "published": "2026-12-29T12:46:39+00:00",
+        "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "44c63c995c66",
+        "title": "Red Hat takes Ansible Galaxy offline following security breach",
+        "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "source": "BleepingComputer",
+        "published": "2026-12-29T12:28:42+00:00",
+        "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "b43151ba7608",
+        "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "published": "2026-12-29T09:16:32+00:00",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "89a711c74b73",
+        "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+        "source": "The Hacker News",
+        "published": "2026-12-29T07:50:25+00:00",
+        "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+        "category": "high_alert"
+      },
+      {
+        "fingerprint": "d34233e5de2e",
+        "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+        "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+        "source": "The Hacker News",
+        "published": "2026-12-29T04:18:04+00:00",
+        "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+        "category": "high_alert"
+      },
+      {
         "fingerprint": "7a03928d630e",
         "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
         "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
@@ -105,64 +151,174 @@
         "published": "2026-12-28T19:59:35+00:00",
         "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
         "category": "high_alert"
-      },
-      {
-        "fingerprint": "6f14fa64aa7d",
-        "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-        "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-        "source": "The Hacker News",
-        "published": "2026-12-28T17:00:39+00:00",
-        "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "11d78e6c4f31",
-        "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-        "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-        "source": "The Hacker News",
-        "published": "2026-12-28T16:04:50+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "2819854a96c9",
-        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-        "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-        "source": "CISA Cyber Advisories",
-        "published": "2026-12-28T12:00:00+00:00",
-        "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentica...",
-        "category": "high_alert"
-      },
-      {
-        "fingerprint": "cddd304c3aba",
-        "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-        "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-        "source": "The Hacker News",
-        "published": "2026-12-28T03:04:29+00:00",
-        "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
-        "category": "high_alert"
       }
     ],
     "bad_updates": [],
-    "upcoming_changes": [],
-    "official_news": [],
+    "upcoming_changes": [
+      {
+        "fingerprint": "3f56953cb327",
+        "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583881",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:15:13+00:00",
+        "summary": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share. Co-owners can edit and run the workflow. GA date: February CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "b49eb092ea4c",
+        "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583880",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:15:13+00:00",
+        "summary": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share. Co-owners can edit and run the workflow. GA date: January CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "8dd0ea750d15",
+        "title": "Copilot Studio: Service principal owner for workflows in GCC High",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583879",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:15:13+00:00",
+        "summary": "Workflows can now be owned by a service principal (a Microsoft Entra app registration) instead of a named user account. GA date: February CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "ebe71bc81519",
+        "title": "Copilot Studio: Service principal owner for workflows in GCC",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583878",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:15:13+00:00",
+        "summary": "In GCC, workflows can now be owned by a service principal, a Microsoft Entra app registration, instead of a named user account. GA date: January CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "8c029af94344",
+        "title": "Viva Glint: View and export deleted users",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583497",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:15:13+00:00",
+        "summary": "Glint service admins can view and export a list of eligible deleted users, including deletion details, to support user management, auditing, and reconciliation. The view is read-only and does not restore users. GA date: February CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "6316b569d90f",
+        "title": "Outlook: Select a range of cells in a table column in received email on Outlook on the web and new Outlook for Windows",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583235",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:15:13+00:00",
+        "summary": "When you receive a table in an email on Outlook Web or New Outlook for Windows, your ability to select content will be much improved. Soon, you will be able to use your mouse to select content in a column, not just content across a row or the whole table. GA date: January CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "76195d1f37b6",
+        "title": "Dynamics 365 Contact Center: Personalized overflow and transfer experiences for DID overflows",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580878",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:07:22+00:00",
+        "summary": "Enhance DID overflow with more flexible, context-aware actions when a dialed-in user is unable to accept a call. Using Conversation Orchestration playbooks, organizations can tailor the overflow experience based on the dialed user and give callers multiple paths to continue their interaction. Key capabilities: User-aware overflow: Configure different overflow actions based on the presence of th...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "0a865c5b91a8",
+        "title": "Dynamics 365 Project Operations: Enable Scheduled Vendor Invoices Auto-Matching and Confirmation",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582577",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:05:42+00:00",
+        "summary": "This feature supports reliable subcontract vendor invoice processing in environments that use asynchronous dual-write. When the feature is enabled, vendor invoice line matching and vendor invoice confirmation are performed through scheduled processing instead of being triggered immediately when records are created in Dataverse. The process validates that all expected actuals and vendor invoice ...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "d3ae77f14e4b",
+        "title": "Outlook: Quick Actions for Calendar Events",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582580",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:05:34+00:00",
+        "summary": "Enable users to quickly edit, duplicate, RSVP to, and manage events directly from the calendar grid without opening event details. Simply long-press an event when viewing your calendar, and select the action from the context menu. GA date: January CY2027",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "643b4a02e047",
+        "title": "Power Automate: Build and maintain desktop flows with AI coding assistants using the Power Automate for desktop MCP server",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582581",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:04:11+00:00",
+        "summary": "We're introducing the Power Automate for desktop MCP server in public preview, enabling makers to create, troubleshoot, and maintain desktop flows using their preferred AI coding assistants, including GitHub Copilot CLI , Claude Code , Codex , Cursor , and OpenCode . By connecting AI coding assistants to Power Automate for desktop through the Model Context Protocol (MCP), makers can describe wh...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "4c6ba99d21f3",
+        "title": "Power Automate: Replay desktop flow runs in the designer",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582582",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:03:59+00:00",
+        "summary": "We're introducing a new debugging experience in Power Automate for desktop that enables makers to open previously executed desktop flow runs directly from the Power Automate portal and replay them in the designer. Instead of investigating execution logs separately, makers can now examine the flow's actions, execution logs, and variable values together in a synchronized view. When video logging ...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "c311c364dacd",
+        "title": "Power Automate: Access desktop flow execution logs from external logging systems",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582583",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:03:53+00:00",
+        "summary": "We're introducing a new capability that allows organizations to access desktop flow execution logs stored in their own external logging systems directly from Power Automate. Organizations can configure an external logging URL at the environment level. When users investigate a desktop flow run, Power Automate provides a link to the corresponding logs in the configured external system. What's new...",
+        "category": "upcoming_changes"
+      },
+      {
+        "fingerprint": "f47108862216",
+        "title": "Dynamics 365 Contact Center: Enhanced conversation supervision",
+        "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582958",
+        "source": "Microsoft 365 Roadmap",
+        "published": "2026-12-29T00:03:36+00:00",
+        "summary": "Conversation supervision and actions are now built into the new supervisor application. Supervisors can see what is happening in any ongoing conversation and take action without switching to another app. Key capabilities include: • Conversation details: Open any ongoing or closed conversation from the Conversations view to see customer details and journey, conversation timeline, duration, and t...",
+        "category": "upcoming_changes"
+      }
+    ],
+    "official_news": [
+      {
+        "fingerprint": "a2580ea3b98d",
+        "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+        "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+        "source": "The Hacker News",
+        "published": "2026-12-29T12:03:05+00:00",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+        "category": "official_news"
+      }
+    ],
     "community_buzz": [
       {
-        "fingerprint": "eb0bac6ce16d",
-        "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-        "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-        "source": "The Hacker News",
-        "published": "2026-12-28T16:27:40+00:00",
-        "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+        "fingerprint": "650816f143c3",
+        "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "source": "BleepingComputer",
+        "published": "2026-12-29T15:00:16+00:00",
+        "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
         "category": "community_buzz"
       },
       {
-        "fingerprint": "44d4198409f9",
-        "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-        "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+        "fingerprint": "b823c70d9670",
+        "title": "Microsoft Defender fails to block malicious sites on iPhones",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+        "source": "BleepingComputer",
+        "published": "2026-12-29T10:56:50+00:00",
+        "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "ad3d30cca2ea",
+        "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+        "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
         "source": "The Hacker News",
-        "published": "2026-12-28T03:49:24+00:00",
-        "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+        "published": "2026-12-29T03:18:00+00:00",
+        "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+        "category": "community_buzz"
+      },
+      {
+        "fingerprint": "a3c436a73dea",
+        "title": "Japan suspends some online services after My Number Portal breach",
+        "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+        "source": "BleepingComputer",
+        "published": "2026-12-28T22:51:08+00:00",
+        "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
         "category": "community_buzz"
       }
     ]
