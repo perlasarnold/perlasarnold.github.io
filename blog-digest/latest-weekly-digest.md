@@ -1,38 +1,38 @@
-# Security Digest - December 28, 2026
+# Security Digest - December 29, 2026
 
 Daily security intelligence briefing for infrastructure and endpoint management teams. Consolidated from authoritative research, vendor advisories, and community discussions.
 
-- **Generated (UTC):** 2026-12-28 23:35:56 +00:00
+- **Generated (UTC):** 2026-12-29 21:00:17 +00:00
 - **Lookback window:** 7 days
 
 ## 🚀 Top Research & Advisories
 - *No high-priority security research detected in this window.*
 ## 💻 AppSec
-- **[CVE-2026-102679](https://nvd.nist.gov/vuln/detail/CVE-2026-102679)** - *(NVD)*
+- **[CVE-2026-119063](https://www.cve.org/CVERecord?id=CVE-2026-119063)** - *(CVE.org)*
+  Monitor developer tool vulnerabilities and supply chain risks.
+
+- **[CVE-2026-130404](https://www.cve.org/CVERecord?id=CVE-2026-130404)** - *(CVE.org)*
   Monitor developer tool vulnerabilities and supply chain risks.
 
 ## 🛠 Infrastructure & Endpoint Control
-- **[CVE-2026-157019](https://www.cve.org/CVERecord?id=CVE-2026-157019)** - *(CVE.org)*
-  Validate Chrome coverage; update managed package if needed.
+- **[New project brings legacy BIOS support as Microsoft moves on with Windows 11 27H2](https://www.neowin.net/news/new-project-brings-legacy-bios-support-as-microsoft-moves-on-with-windows-11-27h2/?utm_source=rss)** - *(Neowin)*
+  Validate workstation security baseline and update compliance.
 
-- **[Google Gemini could soon get its own version of Chrome's Dinosaur game](https://www.neowin.net/news/google-gemini-could-soon-get-its-own-version-of-chromes-dinosaur-game/?utm_source=rss)** - *(Neowin)*
-  Validate Chrome coverage; update managed package if needed.
+- **[Unofficial "WinDroid" project can run Windows 10 Mobile on your Android phone](https://www.neowin.net/news/unofficial-windroid-project-can-run-windows-10-mobile-on-your-android-phone/?utm_source=rss)** - *(Neowin)*
+  Validate workstation security baseline and update compliance.
 
-- **[New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts](https://cybersecuritynews.com/new-windows-malware/)** - *(CybersecurityNews)*
+- **[Windows malware bypasses Google Chrome security feature to steal data, take over accounts](https://www.neowin.net/news/windows-malware-bypasses-google-chrome-security-feature-to-steal-data-take-over-accounts/?utm_source=rss)** - *(Neowin)*
   Validate Chrome coverage; update managed package if needed.
-
-- **[Skip Microsoft 365 fees with a lifetime license to Office 2021](https://www.neowin.net/deals/skip-microsoft-365-fees-with-a-lifetime-license-to-office-2021/?utm_source=rss)** - *(Neowin)*
-  Review Office update channel health and security baseline compliance.
 
 ## 🔍 Quick Links (Watch Items)
-- [Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers](https://cybersecuritynews.com/linux-tcp-rce-exploit/) - *(CybersecurityNews)*
-- [New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts](https://cybersecuritynews.com/new-windows-malware/) - *(CybersecurityNews)*
-- [Anthropic’s Claude Desktop Quietly Scanned Users’ PCs for Hardware and Security Details](https://cybersecuritynews.com/claude-desktop-device-check/) - *(CybersecurityNews)*
-- [Blackboard confirms security breach after global shutdown, expects to restore services soon](https://www.neowin.net/news/blackboard-confirms-security-breach-after-global-shutdown-expects-to-restore-services-soon/?utm_source=rss) - *(Neowin)*
-- [CVE-2026-156596](https://nvd.nist.gov/vuln/detail/CVE-2026-156596) - *(NVD)*
-- [CVE-2026-156596](https://www.cve.org/CVERecord?id=CVE-2026-156596) - *(CVE.org)*
-- [CVE-2026-156595](https://nvd.nist.gov/vuln/detail/CVE-2026-156595) - *(NVD)*
-- [CVE-2026-156595](https://www.cve.org/CVERecord?id=CVE-2026-156595) - *(CVE.org)*
-- [CVE-2026-156594](https://nvd.nist.gov/vuln/detail/CVE-2026-156594) - *(NVD)*
-- [CVE-2026-156594](https://www.cve.org/CVERecord?id=CVE-2026-156594) - *(CVE.org)*
+- [Halo Confirms Hackers Actively Exploiting Halo2Shell 0-Day Vulnerability](https://cybersecuritynews.com/halo2shell-0-day-exploit/) - *(CybersecurityNews)*
+- [Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login](https://cybersecuritynews.com/citrix-xenmobile-flaw/) - *(CybersecurityNews)*
+- [Windows malware bypasses Google Chrome security feature to steal data, take over accounts](https://www.neowin.net/news/windows-malware-bypasses-google-chrome-security-feature-to-steal-data-take-over-accounts/?utm_source=rss) - *(Neowin)*
+- [Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens](https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/) - *(CybersecurityNews)*
+- [CVE-2026-157091](https://nvd.nist.gov/vuln/detail/CVE-2026-157091) - *(NVD)*
+- [CVE-2026-157091](https://www.cve.org/CVERecord?id=CVE-2026-157091) - *(CVE.org)*
+- [CVE-2026-157090](https://www.cve.org/CVERecord?id=CVE-2026-157090) - *(CVE.org)*
+- [CVE-2026-157090](https://nvd.nist.gov/vuln/detail/CVE-2026-157090) - *(NVD)*
+- [CVE-2026-155826](https://nvd.nist.gov/vuln/detail/CVE-2026-155826) - *(NVD)*
+- [CVE-2026-155826](https://www.cve.org/CVERecord?id=CVE-2026-155826) - *(CVE.org)*
 
